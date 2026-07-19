@@ -182,6 +182,34 @@ const PLACES=[
   {name:"Ukai Toriyama — Mt Takao",city:"Tokyo",cat:"fine",meal:"both",note:"55 min Keio Line from Shinjuku + 10 min free sh…",tags:["BOOK"]},
   {name:"Café Accueil Ebisu",city:"Tokyo",cat:"coffee",meal:"both",note:"The right pancake. Between Daikanyama and Ebisu…",tags:[]},
 
+  // ── NEW ADDITIONS ──
+  // Tokyo food
+  {name:"Ozaki Azabujuban — おざき",city:"Tokyo",cat:"sushi",meal:"dinner",note:"Michelin-starred 9 consecutive years. Kappo-style omakase, 20 courses ~30,000 yen. Small counter + private room. Azabu-Juban. Bookable via Tabelog.",tags:[]},
+  {name:"Los Tacos Azules",city:"Tokyo",cat:"casual",meal:"both",note:"Tokyo's best taco. Shibuya. Trust the recommendation.",tags:[]},
+  {name:"Sushi Shin",city:"Tokyo",cat:"sushi",meal:"dinner",note:"Omakase sushi, Higashiazabu. Intimate counter, very good. Book ahead.",tags:["BOOK"]},
+  {name:"Higashiya — Aoyama",city:"Tokyo",cat:"coffee",meal:"both",note:"Japanese wagashi and tea. Aoyama flagship. Very considered, quiet luxury register. Fits the Nov 16 morning circuit perfectly.",tags:[]},
+  {name:"Kakimori — Kuramae",city:"Tokyo",cat:"craft",meal:"shop",note:"Custom notebooks and ink. Japanese stationery at its best. Kuramae, near Asakusa. Nov 14 area.",tags:[]},
+  {name:"Koganeyu sauna — Kinshicho",city:"Tokyo",cat:"bar",meal:"bar",note:"90-year sento renovated 2021. Tattoo-friendly. Craft beer bar, in-house DJ curating vinyl. Top 5 sauna in Tokyo. Online reservation recommended. Near Tokyo Skytree.",tags:[]},
+  {name:"The SG Club — Shibuya",city:"Tokyo",cat:"bar",meal:"bar",note:"Best bar in Japan 2020-21. #23 Asia's 50 Best Bars 2024, ninth consecutive year on the list. Ground floor Guzzle (casual) + basement Sip (speakeasy). Shibuya Jinnan.",tags:[]},
+  {name:"Bar Trench — Ebisu",city:"Tokyo",cat:"bar",meal:"bar",note:"Classic Tokyo bar. Absinthe specialist, bitter cocktails, very considered and dark. Ebisu, near Bar Martha.",tags:[]},
+  {name:"Visvim GYRE — Omotesando",city:"Tokyo",cat:"vintage",meal:"shop",note:"Cult Japanese brand flagship in GYRE building on Omotesando. Heritage-inspired apparel and footwear. Little Cloud Coffee terrace on site. Nov 16 Aoyama circuit.",tags:[]},
+  {name:"WMV Visvim — Nakameguro",city:"Tokyo",cat:"vintage",meal:"shop",note:"Women's Visvim flagship on the Meguro River. 1970s home converted with earthen walls, timber beams, Japanese garden. Nov 21 canal walk.",tags:[]},
+  {name:"Real McCoy's — Harajuku",city:"Tokyo",cat:"vintage",meal:"shop",note:"The original. Japanese reproduction workwear, denim, leather, heritage Americana. Harajuku. The Kobe suit equivalent.",tags:[]},
+  {name:"Minimal Bean to Bar — Azabudai",city:"Tokyo",cat:"coffee",meal:"both",note:"Tokyo's best single-origin chocolate. 5-min walk from teamLab Borderless in Azabudai Hills. Do both on the same visit.",tags:[]},
+  // Kyoto food
+  {name:"Monk — Philosopher's Path",city:"Kyoto",cat:"fine",meal:"dinner",note:"Chef's Table: Pizza on Netflix. Chef Imai, wood-fired oven, 8-course omakase ending in pizza. Seasonal veg from Ohara. 14 guests. Tue-Fri only. Book exactly 2 months out via Resy.",tags:["BOOK","OMAKASE"]},
+  {name:"Farmoon — Kitashirakawa",city:"Kyoto",cat:"fine",meal:"dinner",note:"Chef Masayo Funakoshi. Converted machiya near Ginkaku-ji. By night: ichigen-san okotowari — introduction required. Your friend can text her directly. Seasonal omakase, natural wine.",tags:["OMAKASE"]},
+  {name:"Sushi Wakon — Kyoto",city:"Kyoto",cat:"sushi",meal:"dinner",note:"Michelin 1-star 2024. Blends Edomae Tokyo-style with Kyoto-style sushi (mackerel, steamed). Chef trained in Switzerland, selects Swiss wines. Unusual and excellent.",tags:["OMAKASE","BOOK"]},
+  // Kyoto temples
+  {name:"Kokedera Moss Temple (Saihoji)",city:"Kyoto",cat:"temple",meal:"visit",note:"UNESCO World Heritage. 120 varieties of moss. Starts with sutra copying ceremony. Book exactly 2 months out at saihoji-kokedera.com — ¥4,000 per person, max 2 people. Near Arashiyama. November peak season — book Sept 13 for Nov 13 onwards.",tags:["BOOK"]},
+  {name:"Katsura Imperial Villa",city:"Kyoto",cat:"temple",meal:"visit",note:"Built same era as Versailles. One of Japan's most refined architectural achievements. Reservation required via Imperial Household Agency (kunaicho.go.jp). Limited slots.",tags:["BOOK"]},
+  // ── Aoyama block additions ──
+  {name:"pejite 青山 — ceramics",city:"Tokyo",cat:"craft",meal:"shop",note:"Handpicked Mashiko-ware ceramics in a quiet Minami-Aoyama alley. Everything handmade, staff gives artist notes with purchase. 5-chome, 2-min from Nezu Museum.",tags:[]},
+  {name:"Issey Miyake — Omotesando",city:"Tokyo",cat:"vintage",meal:"shop",note:"Flagship on the Omotesando boulevard. Same stretch as Prada and Nezu Museum. Architecture as bold as the clothes.",tags:[]},
+  {name:"Prada Aoyama",city:"Tokyo",cat:"vintage",meal:"shop",note:"Herzog & de Meuron glass building on Omotesando. Worth seeing as architecture alone. Same boulevard as Issey Miyake.",tags:[]},
+  // Tsukiji
+  {name:"Tsukiji Fish Burger MASA",city:"Tokyo",cat:"casual",meal:"both",note:"The hidden one. Fish wholesaler by morning, burger spot 10am–5pm. Tucked in a narrow covered alley off the main market. Cod burger with panko crust + homemade ginger ale. Owner-chef inspired by New York. Genuinely low-key and excellent.",tags:[]},
+  {name:"Tsukiji Wine Kitchen",city:"Tokyo",cat:"bar",meal:"dinner",note:"Wine bar in the Tsukiji outer market. Natural wine, small plates, market produce. Good for a glass after the morning market visit.",tags:[]},
 ];
 const PACKING=[
   {cat:"Documents & money",items:["Passport (valid 6+ months beyond Nov 2026)","JR Pass 14-day — must buy before Japan","Hotel confirmations (Edition Ginza, Sowaka Kyoto, Benesse House, Yuen Bettei)","Cash 100,000 yen+ — Japan is heavily cash","Suica on iPhone loaded 10,000 yen","eSIM activated before departure"]},
@@ -194,15 +222,15 @@ const CATS=[{id:"all",label:"All"},{id:"sushi",label:"Sushi"},{id:"fine",label:"
 const DAYS=[
   {date:"Nov 13",title:"Arrive · Arthur's Birthday 🎂",hotel:"Edition Ginza",
    fixed:[
-     {id:"f1a",time:"Morning",name:"Tsukiji Outer Market",tags:[]},
-     {id:"f1b",time:"Midday",name:"Hamarikyu Gardens",tags:[]},
-     {id:"f1c",time:"Afternoon",name:"Imperial Palace East Gardens",tags:[]},
+     {id:"f1a",time:"Morning",name:"Tsukiji Outer Market",note:"First meal in Japan. Tamagoyaki, tuna nigiri, Daruma coffee. Hidden gem: Fish Burger MASA (narrow covered alley inside market, cod panko burger + homemade ginger ale, open from 10am). Tsukiji Wine Kitchen for a glass after.",tags:[]},
+     {id:"f1b",time:"Midday",name:"Hamarikyu Gardens",note:"5-min walk from Edition. Tidal pond, November maples.",tags:[]},
+     {id:"f1c",time:"Afternoon",name:"Imperial Palace East Gardens",note:"November maples, no tourists. Free.",tags:[]},
    ],
    choices:[
      {label:"Lunch — first meal in Japan",pick:1,options:[
        {id:"l1a",name:"Sushi Dai — Tsukiji",note:"Original market sushi counter. Queue early.",tags:[]},
        {id:"l1b",name:"Yama Yama — Tsukiji",note:"Thick egg tamago sando, fresh tuna bowl.",tags:[]},
-       {id:"l1c",name:"Fuunji ramen — Shinjuku",note:"Tsukemen dipping ramen. Japan's best. 15-min qu…",tags:[]},
+       {id:"l1c",name:"Fuunji ramen — Shinjuku",note:"Tsukemen dipping ramen. Japan's best. 15-min queue.",tags:[]},
        {id:"l1d",name:"Skip lunch — too jet-lagged",note:"Arrive 6:50am. Body says no.",tags:[]},
      ]},
      {label:"Tonight — group of 6 or couple?",pick:1,options:[
@@ -211,384 +239,346 @@ const DAYS=[
      ]},
      {label:"Birthday dinner — GROUP of 6",pick:1,options:[
        
-       {id:"g1b",name:"Narukiyo — Shibuya",note:"No menu, chef decides for everyone. Cash only. …",tags:["D","GROUP"]},
+       {id:"g1b",name:"Narukiyo — Shibuya",note:"No menu, chef decides for everyone. Cash only. Provocative art room. Dua's obsession.",tags:["D","GROUP"]},
        
        
        
-       {id:"g1f",name:"Kagurazaka Ishikawa — kaiseki for 6",note:"2 Michelin stars. Private tatami room. Book mon…",tags:["GROUP","BOOK"]},
-       {id:"g1g",name:"Warayaki Gyuu — straw-fire beef, Ginza",note:"Wagyu seared tableside over burning straw. Thea…",tags:["GROUP"]},
-       {id:"g1h",name:"Ginza Torishige — since 1931",note:"Third generation yakitori, 120 seats, prix-fixe…",tags:["GROUP"]},
+       {id:"g1f",name:"Kagurazaka Ishikawa — kaiseki for 6",note:"2 Michelin stars. Private tatami room. Book months out.",tags:["GROUP","BOOK"]},
+       {id:"g1g",name:"Warayaki Gyuu — straw-fire beef, Ginza",note:"Wagyu seared tableside over burning straw. Theatrical and delicious.",tags:["GROUP"]},
+       {id:"g1h",name:"Ginza Torishige — since 1931",note:"Third generation yakitori, 120 seats, prix-fixe from 7,100 yen. Signature dry curry finale. Great group option.",tags:["GROUP"]},
      ]},
      {label:"Birthday dinner — COUPLE (intimate)",pick:1,options:[
        
-       {id:"c1b",name:"L'Effervescence — Nishi-Azabu",note:"3 Michelin stars. Most romantic high-end dinner…",tags:["BOOK","ARTHUR"]},
-       {id:"c1c",name:"Ryugin — Roppongi",note:"3 Michelin stars. Precise Japanese kaiseki. Int…",tags:["BOOK","ARTHUR"]},
-       {id:"c1d",name:"Jade Room, Edition",note:"In-hotel. No navigation after 12-hour flight. G…",tags:["ARTHUR"]},
-       {id:"c1e",name:"Pigneto — Four Seasons Otemachi",note:"Italian terrace, Imperial Palace views. Virtù c…",tags:["YOU","ARTHUR"]},
+       {id:"c1b",name:"L'Effervescence — Nishi-Azabu",note:"3 Michelin stars. Most romantic high-end dinner in Tokyo. Book 2-3 months out.",tags:["BOOK","ARTHUR"]},
+       {id:"c1c",name:"Ryugin — Roppongi",note:"3 Michelin stars. Precise Japanese kaiseki. Intimate and thoughtful.",tags:["BOOK","ARTHUR"]},
+       {id:"c1d",name:"Jade Room, Edition",note:"In-hotel. No navigation after 12-hour flight. Good food, beautiful room.",tags:["ARTHUR"]},
+       {id:"c1e",name:"Pigneto — Four Seasons Otemachi",note:"Italian terrace, Imperial Palace views. Virtù cocktails on 39th floor after.",tags:["YOU","ARTHUR"]},
      ]},
      {label:"Birthday activity",pick:1,options:[
-       {id:"b1a",name:"Shibuya Sky — rooftop at sunset",note:"Open-air rooftop 229m up. Tokyo at golden hour …",tags:["ARTHUR"]},
-       {id:"b1b",name:"teamLab Planets — immersive art",note:"Walk through knee-deep water into infinite mirr…",tags:["GROUP","BOOK","ARTHUR"]},
-       {id:"b1c",name:"Karaoke — Shidax or Big Echo",note:"Private room, all-you-can-drink, tambourines. Q…",tags:["GROUP"]},
+       {id:"b1a",name:"Shibuya Sky — rooftop at sunset",note:"Open-air rooftop 229m up. Tokyo at golden hour with the crossing below. Book timed entry.",tags:["ARTHUR"]},
+       {id:"b1b",name:"teamLab Planets — immersive art",note:"Walk through knee-deep water into infinite mirror spaces. Magical for a group or couple. Book ahead.",tags:["GROUP","BOOK","ARTHUR"]},
+       {id:"b1c",name:"Karaoke — Shidax or Big Echo",note:"Private room, all-you-can-drink, tambourines. Quintessential Tokyo group night.",tags:["GROUP"]},
        
        {id:"b1e",name:"Skip — dinner and bed",note:"12-hour flight. A great dinner is enough.",tags:[]},
      ]},
      {label:"After dinner",pick:1,options:[
-       {id:"a1a",name:"Golden Gai — Shinjuku",note:"200+ micro-bars, 5-8 seats each. Friday night i…",tags:[]},
-       {id:"a1a2",name:"Ebisu Yokocho",note:"Covered alleyway of 20 izakayas. Less touristy …",tags:[]},
-       {id:"a1b",name:"Bar Martha — couple",note:"SV. 1970s Tannoy, jazz, hard bop. No photos. Th…",tags:["SV","ARTHUR"]},
+       {id:"a1a",name:"Golden Gai — Shinjuku",note:"200+ micro-bars, 5-8 seats each. Friday night is peak. The whole group fits.",tags:[]},
+       {id:"a1a2",name:"Ebisu Yokocho",note:"Covered alleyway of 20 izakayas. Less touristy than Golden Gai. 2-min from Ebisu Station. Good second option.",tags:[]},
+       {id:"a1b",name:"Bar Martha — couple",note:"SV. 1970s Tannoy, jazz, hard bop. No photos. The right end to a birthday night.",tags:["SV","ARTHUR"]},
        {id:"a1c",name:"Early night",note:"12-hour flight. Sometimes bed is the move.",tags:[]},
      ]},
    ]},
   {date:"Nov 14",title:"Sumo stable → Amamoto",hotel:"Edition Ginza",
    fixed:[
-     {id:"f2a",time:"7:30am",name:"Sumo stable — Ryogoku",tags:["BOOK"]},
-     {id:"f2b",time:"10am",name:"Sumida Hokusai Museum",tags:[]},
-     {id:"f2c",time:"Midday",name:"Senso-ji + Asakusa",tags:[]},
-     {id:"f2d",time:"6:30pm",name:"Higashiazabu Amamoto",tags:["BOOK","OMAKASE"]},
+     {id:"f2a",time:"7:30am",name:"Sumo stable — Ryogoku",note:"Ringside training. Book via Magical Trip or Wabunka.",tags:["BOOK"]},
+     {id:"f2b",time:"10am",name:"Sumida Hokusai Museum",note:"Sejima building. Great Wave in context. Near Ryogoku.",tags:[]},
+     {id:"f2c",time:"Midday",name:"Senso-ji + Asakusa",note:"Nakamise to Kappabashi kitchen tools.",tags:[]},
+     {id:"f2d",time:"6:30pm",name:"Higashiazabu Amamoto",note:"The dinner of the trip (couple only). Book July 1 at 1am London. Small counter.",tags:["BOOK","OMAKASE"]},
    ],
    choices:[
      {label:"Lunch — east Tokyo",pick:1,options:[
-       {id:"l2a",name:"Benitsuru pancakes — Asakusa",note:"Rice flour soufflé pancakes. Queue from 6:30am …",tags:[]},
-       {id:"l2b",name:"Kamachiku Udon — Nezu",note:"Michelin Bib Gourmand. 100-year stone warehouse…",tags:[]},
-       {id:"l2c",name:"Tempura Kondo — Ginza",note:"2 Michelin stars. Lunch from 9,900 yen. Novembe…",tags:["BOOK","YOU"]},
-       {id:"l2d",name:"Sometaro — Asakusa okonomiyaki",note:"Since 1937. Cook it yourself at the table. Near…",tags:[]},
-       {id:"l2e",name:"Nakajima — Shinjuku",note:"1 Michelin star sardines. Cheapest Michelin lun…",tags:[]},
+       {id:"l2a",name:"Benitsuru pancakes — Asakusa",note:"Rice flour soufflé pancakes. Queue from 6:30am for same-day ticket. 120 spots. Near Senso-ji.",tags:[]},
+       {id:"l2b",name:"Kamachiku Udon — Nezu",note:"Michelin Bib Gourmand. 100-year stone warehouse by Kengo Kuma, glass extension over Japanese garden. Closed Sun/Mon.",tags:[]},
+       {id:"l2c",name:"Tempura Kondo — Ginza",note:"2 Michelin stars. Lunch from 9,900 yen. November = matsutake. Book ahead.",tags:["BOOK","YOU"]},
+       {id:"l2d",name:"Sometaro — Asakusa okonomiyaki",note:"Since 1937. Cook it yourself at the table. Near Senso-ji.",tags:[]},
+       {id:"l2e",name:"Nakajima — Shinjuku",note:"1 Michelin star sardines. Cheapest Michelin lunch in Tokyo at 1,000 yen.",tags:[]},
      ]},
      {label:"Afternoon art",pick:1,options:[
-       {id:"a2a",name:"SCAI The Bathhouse — Yanaka",note:"200-year-old bathhouse, best contemporary galle…",tags:[]},
+       {id:"a2a",name:"SCAI The Bathhouse — Yanaka",note:"200-year-old bathhouse, best contemporary gallery in Tokyo. Free.",tags:[]},
        {id:"a2b",name:"Mori Art Museum",note:"53rd floor Roppongi Hills. Check November show.",tags:["D"]},
-       {id:"a2c",name:"teamLab Borderless + Azabudai Hills Market",note:"Immersive digital art + extraordinary food hall…",tags:["BOOK","ARTHUR"]},
-       {id:"a2d",name:"Kayaba Coffee + Yanaka Ginza",note:"Since 1938. Best egg sando. Old Tokyo shitamach…",tags:["NG"]},
+       {id:"a2c",name:"teamLab Borderless + Azabudai Hills Market",note:"Immersive digital art + extraordinary food hall. Book timed entry.",tags:["BOOK","ARTHUR"]},
+       {id:"a2d",name:"Kayaba Coffee + Yanaka Ginza",note:"Since 1938. Best egg sando. Old Tokyo shitamachi neighbourhood.",tags:["NG"]},
+      {id:"a2e",name:"Kakimori — Kuramae",note:"Custom notebooks and ink. Japanese stationery at its finest. Kuramae, 15-min from Asakusa. A beautiful stop.",tags:[]},
      ]},
      {label:"Dinner — GROUP of 6 (while couple goes to Amamoto)",pick:1,options:[
-       {id:"dg2a",name:"Narukiyo — Shibuya",note:"No menu, chef decides for everyone. Cash only. …",tags:["D","GROUP"]},
-       {id:"dg2b",name:"Kagurazaka Ishikawa — kaiseki for 6",note:"2 Michelin stars. Private tatami room. Book mon…",tags:["GROUP","BOOK"]},
-       {id:"dg2c",name:"Gonpachi Nishi-Azabu",note:"Multi-level robata and yakitori. Dramatic inter…",tags:["GROUP"]},
-       {id:"dg2d",name:"Ginza Torishige — since 1931",note:"120 seats, third generation. Prix-fixe from 7,1…",tags:["GROUP"]},
-       {id:"dg2e",name:"Toriyoshi — Nakameguro (walk-in)",note:"Walk-in only. Founder Inomata trained Torishiki…",tags:[]},
-       {id:"dg2f",name:"Janka — Shibuya yakiniku",note:"Real wasabi kalbi, A5 wagyu, moody lighting. Se…",tags:["GROUP"]},
-       {id:"dg2g",name:"Warayaki Gyuu — straw-fire beef",note:"Wagyu seared over burning straw tableside. Thea…",tags:["GROUP"]},
+       {id:"dg2a",name:"Narukiyo — Shibuya",note:"No menu, chef decides for everyone. Cash only. Dua's obsession. The group's version of the special dinner.",tags:["D","GROUP"]},
+       {id:"dg2b",name:"Kagurazaka Ishikawa — kaiseki for 6",note:"2 Michelin stars. Private tatami room. Book months out.",tags:["GROUP","BOOK"]},
+       {id:"dg2c",name:"Gonpachi Nishi-Azabu",note:"Multi-level robata and yakitori. Dramatic interior. Good for a group.",tags:["GROUP"]},
+       {id:"dg2d",name:"Ginza Torishige — since 1931",note:"120 seats, third generation. Prix-fixe from 7,100 yen. Signature dry curry. Easy to book.",tags:["GROUP"]},
+       {id:"dg2e",name:"Toriyoshi — Nakameguro (walk-in)",note:"Walk-in only. Founder Inomata trained Torishiki's Ikegawa — the original master. Date chicken. Arrive before 6pm.",tags:[]},
+       {id:"dg2f",name:"Janka — Shibuya yakiniku",note:"Real wasabi kalbi, A5 wagyu, moody lighting. Serious yakiniku the group will remember.",tags:["GROUP"]},
+       {id:"dg2g",name:"Warayaki Gyuu — straw-fire beef",note:"Wagyu seared over burning straw tableside. Theatrical and delicious.",tags:["GROUP"]},
      ]},
      {label:"After dinner — regroup",pick:1,options:[
-       {id:"n2a",name:"Golden Gai — all together",note:"Couple joins after Amamoto. 200+ micro-bars. Th…",tags:[]},
-       {id:"n2b",name:"Bar Martha — couple only",note:"SV. 1970s Tannoy, jazz. No photos. Intimate end…",tags:["SV","ARTHUR"]},
-       {id:"n2c",name:"Nonbei Yokocho — Shibuya",note:"Narrow alleyway, glowing lanterns, tiny izakaya…",tags:[]},
+       {id:"n2a",name:"Golden Gai — all together",note:"Couple joins after Amamoto. 200+ micro-bars. The perfect reunion point.",tags:[]},
+       {id:"n2b",name:"Bar Martha — couple only",note:"SV. 1970s Tannoy, jazz. No photos. Intimate end to an extraordinary dinner.",tags:["SV","ARTHUR"]},
+       {id:"n2c",name:"Nonbei Yokocho — Shibuya",note:"Narrow alleyway, glowing lanterns, tiny izakayas. Good for all 6.",tags:[]},
        {id:"n2d",name:"Back to Edition",note:"Amamoto ends late. That's enough.",tags:[]},
      ]},
    ]},
   {date:"Nov 15",title:"Tokyo free day · Art · Sushi",hotel:"Edition Ginza",
    fixed:[
-     {id:"f3a",time:"Morning",name:"Oedo Antique Market — Tokyo Intl Forum",tags:["NG"]},
-     {id:"f3b",time:"Late morning",name:"21_21 Design Sight — Roppongi",tags:[]},
+     {id:"f3a",time:"Morning",name:"Oedo Antique Market — Tokyo Intl Forum",note:"~250 dealers. Best pieces gone by 10am. Free. Yurakucho area — central Tokyo.",tags:["NG"]},
+     {id:"f3b",time:"Late morning",name:"21_21 Design Sight — Roppongi",note:"Tadao Ando + Issey Miyake. Check November programme.",tags:[]},
    ],
    choices:[
      {label:"Morning coffee",pick:1,options:[
-       {id:"m3a",name:"Glitch Coffee — Ginza",note:"Top-of-top specialty single origin. New Ginza l…",tags:[]},
-       {id:"m3b",name:"Bongen — Nihonbashi",note:"Noh theatre-inspired interiors in burnt cedar. …",tags:[]},
-       {id:"m3c",name:"Fuglen Tokyo — Tomigaya",note:"★ NOT TO MISS. SV + NG. Norwegian coffee, 1960s…",tags:["SV","NG"]},
+       {id:"m3a",name:"Glitch Coffee — Ginza",note:"Top-of-top specialty single origin. New Ginza location, on the way from Edition to Forum.",tags:[]},
+       {id:"m3b",name:"Bongen — Nihonbashi",note:"Noh theatre-inspired interiors in burnt cedar. Bonsai displayed. Signature Latte Rich with double beans.",tags:[]},
+       {id:"m3c",name:"Fuglen Tokyo — Tomigaya",note:"★ NOT TO MISS. SV + NG. Norwegian coffee, 1960s mid-century interior.",tags:["SV","NG"]},
      ]},
      {label:"Lunch — central Tokyo",pick:1,options:[
-       {id:"l3a",name:"Pizza Marumo — Ebisu",note:"Top 10 world. Japanese Umami pizza ranked 3rd g…",tags:["BOOK"]},
+       {id:"l3a0",name:"Los Tacos Azules — Shibuya",note:"Tokyo's best taco. Trust the recommendation. Fun, casual, very good.",tags:[]},
+       {id:"l3a",name:"Pizza Marumo — Ebisu",note:"Top 10 world. Japanese Umami pizza ranked 3rd globally by Time Out. Chef trained at Savoy. Book ahead.",tags:["BOOK"]},
        {id:"l3b",name:"Savoy Pizza — Azabujuban",note:"Reference Neapolitan since 1995.",tags:[]},
        {id:"l3c",name:"Wagyumafia The Burger — Jingumae",note:"Walk-in. Kobe Chateaubriand cutlet sando.",tags:[]},
-       {id:"l3d",name:"Ichiran Ramen",note:"Solo booth tonkotsu. The quintessential Japanes…",tags:[]},
+       {id:"l3d",name:"Ichiran Ramen",note:"Solo booth tonkotsu. The quintessential Japanese solo lunch.",tags:[]},
      ]},
      {label:"Afternoon",pick:1,options:[
        {id:"a3a",name:"Mori Art Museum — Roppongi Hills",note:"53rd floor. Check November exhibition.",tags:["D"]},
-       {id:"a3b",name:"Taka Ishii Gallery — Roppongi",note:"Best contemporary art gallery in Tokyo. Moriyam…",tags:[]},
-       {id:"a3c",name:"Namco Tokyo arcade — Azabudai Hills",note:"Multi-floor arcade with bar, AI DJ, claw machin…",tags:[]},
-       {id:"a3d",name:"Akihabara arcade crawl",note:"GiGO Akihabara + Super Potato retro games. The …",tags:[]},
-       {id:"a3e",name:"Azabudai Hills wander",note:"Newest Tokyo mega-development. Teamlab space, H…",tags:[]},
+       {id:"a3b",name:"Taka Ishii Gallery — Roppongi",note:"Best contemporary art gallery in Tokyo. Moriyama, Araki. Free.",tags:[]},
+       {id:"a3c",name:"Namco Tokyo arcade — Azabudai Hills",note:"Multi-floor arcade with bar, AI DJ, claw machines, prize games. Inside Azabudai Hills — same building as teamLab. Open late.",tags:[]},
+       {id:"a3d",name:"Akihabara arcade crawl",note:"GiGO Akihabara + Super Potato retro games. The real arcade district. 20-min from central Tokyo.",tags:[]},
+       {id:"a3e",name:"Azabudai Hills wander",note:"Newest Tokyo mega-development. Teamlab space, Hermès flagship, wild architecture.",tags:[]},
      ]},
      {label:"Dinner",pick:1,options:[
        {id:"d3a",name:"Sushi Kojima",note:"Your favourite. 1 Michelin star, Edomae omakase.",tags:["YOU","OMAKASE","BOOK"]},
-       {id:"d3b",name:"Sushidokoro Yamato",note:"★ BOOK AHEAD — midnight slot release on TableAl…",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d3b",name:"Sushidokoro Yamato",note:"★ BOOK AHEAD — midnight slot release on TableAll. Set alarm. Worth the attempt.",tags:["YOU","OMAKASE","BOOK"]},
        {id:"d3c",name:"Cignale Enoteca",note:"Italian-Japanese omakase. Your top 3.",tags:["YOU","OMAKASE","BOOK"]},
-       {id:"d3d",name:"Jambo Hanare",note:"★ BOOK AHEAD via TableAll. Best yakiniku in Tok…",tags:["YOU","BOOK"]},
-       {id:"d3e",name:"Ahiru Store — Tomigaya",note:"★ Worth it — one of the best natural wine bars …",tags:["NG"]},
-       {id:"d3f",name:"Ebisu Yokocho",note:"Covered alleyway of 20 izakayas. Less touristy …",tags:[]},
+       {id:"d3d",name:"Jambo Hanare",note:"★ BOOK AHEAD via TableAll. Best yakiniku in Tokyo. Pre-order the Chateaubriand by phone when confirming.",tags:["YOU","BOOK"]},
+       {id:"d3e",name:"Ahiru Store — Tomigaya",note:"★ Worth it — one of the best natural wine bars in Tokyo. Walk-in only, arrive before 7pm or it fills. Small plates.",tags:["NG"]},
+       {id:"d3f",name:"Ebisu Yokocho",note:"Covered alleyway of 20 izakayas. Less touristy than Golden Gai. 2-min from Ebisu Station.",tags:[]},
      ]},
      {label:"Late night listening bar",pick:1,options:[
+       {id:"n3a0",name:"The SG Club — Shibuya",note:"Best bar in Japan 2020-21. #23 Asia's 50 Best Bars. Ground floor Guzzle (casual, vintage west coast) + basement Sip (speakeasy). World-class.",tags:[]},
        {id:"n3a",name:"Bar Martha — Ebisu",note:"SV + NG. 1970s Tannoy. Jazz, hard bop. No photos.",tags:["SV","NG"]},
-       {id:"n3b",name:"Bar Track — Tokyo",note:"SV. Analog system, deep catalogue. World's 50 B…",tags:["SV"]},
-       {id:"n3c",name:"Studio Mule — Shibuya",note:"SV. Mule Musiq founder. Klipsch Cornwall speake…",tags:["SV"]},
-       {id:"n3d",name:"Musium — Roppongi",note:"100,000+ records in a vault. Vintage speakers, …",tags:[]},
-       {id:"n3e",name:"Record Bar 33⅓RPM — Shibuya",note:"Write one request slip. 6,000-piece UK/US rock …",tags:["SV"]},
+       {id:"n3b",name:"Bar Track — Tokyo",note:"SV. Analog system, deep catalogue. World's 50 Best Discovery.",tags:["SV"]},
+       {id:"n3c",name:"Studio Mule — Shibuya",note:"SV. Mule Musiq founder. Klipsch Cornwall speakers. 1,000+ natural wines.",tags:["SV"]},
+       {id:"n3d",name:"Musium — Roppongi",note:"100,000+ records in a vault. Vintage speakers, Japanese whisky. Spectacular space.",tags:[]},
+       {id:"n3e",name:"Record Bar 33⅓RPM — Shibuya",note:"Write one request slip. 6,000-piece UK/US rock + pop. Rules-based. No groups over 6.",tags:["SV"]},
        {id:"n3f",name:"Blue Note Tokyo",note:"Legendary jazz venue. Check November schedule.",tags:["NG"]},
        {id:"n3g",name:"Early night",note:"Rest.",tags:[]},
      ]},
    ]},
   {date:"Nov 16",title:"Aoyama + DSM → Kyoto afternoon",hotel:"Edition → Sowaka Kyoto",
    fixed:[
-     {id:"f4a",time:"9am",name:"Nezu Museum",tags:["NG"]},
-     {id:"f4b",time:"Late morning",name:"Aoyama block + Omotesando vintage",tags:["NG"]},
-     {id:"f4c",time:"Midday",name:"DSM Ginza + Lemaire Ebisu",tags:[]},
-     {id:"f4d",time:"Afternoon",name:"Tokyo Beauty & Gift Run",tags:["YOU"]},
-     {id:"f4e",time:"3-4pm",name:"Shinkansen Tokyo → Kyoto",tags:[]},
+     {id:"f4a",time:"9am",name:"Nezu Museum",note:"Kengo Kuma. 7 National Treasures. November maple garden. Before 10am. At the end of the Omotesando boulevard — Issey Miyake and Prada are on the same stretch on the way.",tags:["NG"]},
+     {id:"f4b",time:"Late morning",name:"Aoyama + Omotesando block",note:"QOO · Casanova Vintage · KOMEHYO · pejite 青山 (Mashiko ceramics, narrow alley, 5-chome) · Higashiya wagashi tea · Visvim GYRE · Issey Miyake flagship · Prada Aoyama (Herzog & de Meuron glass building) · Traditional Crafts Aoyama Square.",tags:["NG"]},
+     {id:"f4c",time:"Midday",name:"DSM Ginza + Lemaire Ebisu",note:"CDG, Alaïa, The Row. Lemaire: 1960s former residence, shoji screens.",tags:[]},
+     {id:"f4d",time:"Afternoon",name:"Tokyo Beauty & Gift Run",note:"Isetan Beauty + Matsumoto Kiyoshi + MEGA Don Quijote Shibuya + @cosme Tokyo if time. Best moment for cosmetics/skincare before Kyoto.",tags:["YOU"]},
+     {id:"f4e",time:"3-4pm",name:"Shinkansen Tokyo → Kyoto",note:"2h20. JR Pass. Arrive Kyoto 5:30-6pm. Taxi to Sowaka Gion.",tags:[]},
    ],
    choices:[
      {label:"Morning coffee before Nezu",pick:1,options:[
-       {id:"m4a",name:"Glitch Coffee — Ginza",note:"Top-of-top specialty single origin. Near Editio…",tags:[]},
-       {id:"m4b",name:"Bongen — Nihonbashi",note:"Noh theatre-inspired burnt cedar interiors. Bon…",tags:[]},
-       {id:"m4c",name:"Koffee Mameya — Omotesando",note:"Precision pour-over. Near Nezu Museum. Staff ch…",tags:["NG"]},
+       {id:"m4a",name:"Glitch Coffee — Ginza",note:"Top-of-top specialty single origin. Near Edition, on the way.",tags:[]},
+       {id:"m4b",name:"Bongen — Nihonbashi",note:"Noh theatre-inspired burnt cedar interiors. Bonsai displayed. Worth a detour.",tags:[]},
+       {id:"m4c",name:"Koffee Mameya — Omotesando",note:"Precision pour-over. Near Nezu Museum. Staff choose your cup by flavour profile.",tags:["NG"]},
      ]},
      {label:"Lunch — Tokyo before departure",pick:1,options:[
-       {id:"l4a",name:"Pizza Bar on the 38th — Mandarin Oriental",note:"6-piece pizza omakase. Book 2 months out. World…",tags:["BOOK"]},
+       {id:"l4a",name:"Pizza Bar on the 38th — Mandarin Oriental",note:"6-piece pizza omakase. Book 2 months out. World's 50 top pizzerias.",tags:["BOOK"]},
        {id:"l4b",name:"Afuri — yuzu shio ramen",note:"Light yuzu ramen. Omotesando or Harajuku. Quick.",tags:[]},
-       {id:"l4c",name:"Gyukatsu Motomura",note:"Wagyu beef katsu you finish on a hot stone your…",tags:[]},
+       {id:"l4c",name:"Gyukatsu Motomura",note:"Wagyu beef katsu you finish on a hot stone yourself. Queue outside.",tags:[]},
      ]},
      {label:"Kyoto arrival dinner",pick:1,options:[
-       {id:"d4a",name:"Miyoshi Gion — wagyu kaiseki",note:"DO NOT MISS. OAD #23 Japan 2025. TableAll. Firs…",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d4a",name:"Miyoshi Gion — wagyu kaiseki",note:"DO NOT MISS. OAD #23 Japan 2025. TableAll. First Kyoto night.",tags:["YOU","OMAKASE","BOOK"]},
        {id:"d4b",name:"Nakamura",note:"Since 1716. Ask Sowaka concierge on check-in.",tags:["OMAKASE"]},
-       {id:"d4c",name:"Rohan — Gion",note:"Post-Kikunoi chef, izakaya. Saba sando. No rese…",tags:[]},
+       {id:"d4c",name:"Rohan — Gion",note:"Post-Kikunoi chef, izakaya. Saba sando. No reservation needed.",tags:[]},
        {id:"d4d",name:"Tousuiro — Kyoto tofu kaiseki",note:"Gentle, warming first Kyoto dinner.",tags:[]},
      ]},
      {label:"After dinner — first Kyoto night",pick:1,options:[
-       {id:"n4a",name:"Walk Gion + Pontocho",note:"Hanamikoji at dusk. Pontocho lanterns after 7pm…",tags:[]},
-       {id:"n4b",name:"Bee's Knees",note:"Yellow door. Art Deco speakeasy. NG + SV. First…",tags:["NG","SV"]},
-       {id:"n4c",name:"Hachimonjiya",note:"Kai Fusayoshi's bar. 50 years of Kyoto photogra…",tags:[]},
+       {id:"n4a",name:"Walk Gion + Pontocho",note:"Hanamikoji at dusk. Pontocho lanterns after 7pm. The Kyoto arrival ritual.",tags:[]},
+       {id:"n4b",name:"Bee's Knees",note:"Yellow door. Art Deco speakeasy. NG + SV. First Kyoto drink.",tags:["NG","SV"]},
+       {id:"n4c",name:"Hachimonjiya",note:"Kai Fusayoshi's bar. 50 years of Kyoto photography on every wall.",tags:[]},
        {id:"n4d",name:"Early night — long travel day",note:"Rest.",tags:[]},
      ]},
    ]},
   {date:"Nov 17",title:"Fushimi Inari · Arashiyama · Antiques · Kaiseki",hotel:"Sowaka Kyoto",
    fixed:[
-     {id:"f5a",time:"6:30am",name:"Fushimi Inari — summit walk",tags:[]},
-     {id:"f5b",time:"8:30am",name:"Arashiyama bamboo grove + Tenryu-ji",tags:[]},
-     {id:"f5c",time:"Late morning",name:"Shinmonzen + Furumonzen antiques",tags:["NG"]},
-     {id:"f5d",time:"Afternoon",name:"Craft + scent circuit: Aritsugu · Nishiki · Kaikado · Kamiji Kakimoto · APFR · Taiga Takahashi",tags:["NG"]},
+     {id:"f5a0",time:"Option",name:"Kokedera Moss Temple (Saihoji)",note:"UNESCO. 120 moss varieties. Book 2 months out at saihoji-kokedera.com. Near Arashiyama — combine with bamboo grove. Max 2 people, ¥4,000.",tags:["BOOK"]},
+     {id:"f5a",time:"6:30am",name:"Fushimi Inari — summit walk",note:"Empty vermilion gates, mist. Climb to the top. Blessed sake at summit stalls. 2 hours return.",tags:[]},
+     {id:"f5b",time:"8:30am",name:"Arashiyama bamboo grove + Tenryu-ji",note:"Right after Fushimi Inari while still empty. Peak November maple in Tenryu-ji garden.",tags:[]},
+     {id:"f5c",time:"Late morning",name:"Shinmonzen + Furumonzen antiques",note:"Best antique streets in Japan. Lacquer, ceramics, scrolls. NG essential.",tags:["NG"]},
+     {id:"f5d",time:"Afternoon",name:"Craft + scent circuit: Aritsugu · Nishiki · Kaikado · Kamiji Kakimoto · APFR · Taiga Takahashi",note:"Knives engraved since 1560 · pickles + yuba · tea caddies since 1875 · washi paper since 1845 · APFR fragrance 120yr townhouse Teramachi · Taiga Takahashi Gion back alley: store/gallery/tea room, one of the best retail experiences in Japan.",tags:["NG"]},
    ],
    choices:[
      {label:"Morning coffee — Kyoto",pick:1,options:[
-       {id:"m5a",name:"Hario Café — Higashiyama",note:"Glassware brand flagship café. V60 drippers and…",tags:[]},
-       {id:"m5b",name:"[ki:] Café Kyoto",note:"Design-forward precision brewing. Minimal inter…",tags:[]},
+       {id:"m5a",name:"Hario Café — Higashiyama",note:"Glassware brand flagship café. V60 drippers and siphons in action. Historic building. Perfect Kyoto calm.",tags:[]},
+       {id:"m5b",name:"[ki:] Café Kyoto",note:"Design-forward precision brewing. Minimal interior. Consistently recommended.",tags:[]},
        {id:"m5c",name:"Skip — go straight to Fushimi Inari",note:"6:30am is the move. Don't delay.",tags:[]},
      ]},
      {label:"Lunch — Kyoto",pick:1,options:[
        {id:"l5a",name:"Okutan Nanzenji — Buddhist tofu since 1635",note:"Yudofu in a garden. Meditative and light.",tags:[]},
        {id:"l5b",name:"Honke Owariya — soba since 1465",note:"Oldest soba restaurant in Japan. Teramachi-dori.",tags:[]},
-       {id:"l5c",name:"Nishiki Market eat-as-you-go",note:"Pickles, yuba, matcha soft serve. Standing lunc…",tags:["NG"]},
-       {id:"l5d",name:"Kyo Amahare (Sabo Kyo)",note:"Contemporary Japanese tea in a machiya warehous…",tags:["BOOK"]},
+       {id:"l5c",name:"Nishiki Market eat-as-you-go",note:"Pickles, yuba, matcha soft serve. Standing lunch while shopping.",tags:["NG"]},
+       {id:"l5d",name:"Kyo Amahare (Sabo Kyo)",note:"Contemporary Japanese tea in a machiya warehouse. Opened spring 2024. Reserve ahead.",tags:["BOOK"]},
      ]},
      {label:"Kaiseki dinner",pick:1,options:[
-       {id:"d5a",name:"Miyoshi Gion — wagyu kaiseki",note:"DO NOT MISS. OAD #23 Japan 2025. If not done No…",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d5a",name:"Miyoshi Gion — wagyu kaiseki",note:"DO NOT MISS. OAD #23 Japan 2025. If not done Nov 16.",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d5a2",name:"Monk — Philosopher's Path",note:"Chef's Table: Pizza. Wood-fired 8-course omakase ending in pizza. 14 guests. Book exactly 2 months out via Resy. Tue-Fri only.",tags:["OMAKASE","BOOK"]},
+       {id:"d5a3",name:"Farmoon — Kitashirakawa",note:"Chef Masayo Funakoshi. Converted machiya near Ginkaku-ji. Introduction required — your friend can text her directly.",tags:["OMAKASE"]},
+       {id:"d5a4",name:"Sushi Wakon",note:"Michelin 1-star. Edomae + Kyoto-style sushi. Chef trained in Switzerland. Swiss wines. Unusual and excellent.",tags:["OMAKASE","BOOK"]},
        {id:"d5b",name:"Nakamura",note:"Since 1716. Ask Sowaka concierge.",tags:["OMAKASE"]},
        {id:"d5c",name:"Kikunoi Honten",note:"3 Michelin stars. The prestigious option.",tags:["OMAKASE","BOOK"]},
-       {id:"d5d",name:"Mizai",note:"Chef forages personally every morning from the …",tags:["OMAKASE"]},
+       {id:"d5d",name:"Mizai",note:"Chef forages personally every morning from the mountains.",tags:["OMAKASE"]},
      ]},
      {label:"After dinner bar",pick:1,options:[
        {id:"n5a",name:"Bee's Knees",note:"Yellow door. Art Deco speakeasy. NG + SV.",tags:["NG","SV"]},
        {id:"n5b",name:"Jazz Spot Yamatoya",note:"SV. Since 1958. Basement Kiyamachi-dori.",tags:["SV"]},
        {id:"n5c",name:"Music Bar 1G",note:"Fridge door entrance. Underground Kyoto.",tags:["YOU"]},
-       {id:"n5d",name:"Hachimonjiya",note:"Kai Fusayoshi's bar. 50 years of Kyoto photogra…",tags:[]},
+       {id:"n5d",name:"Hachimonjiya",note:"Kai Fusayoshi's bar. 50 years of Kyoto photography.",tags:[]},
      ]},
    ]},
   {date:"Nov 18",title:"Hiroshima · Peace Memorial · Miyajima",hotel:"Sowaka Kyoto",
    fixed:[
-     {id:"f6a",time:"7:00am",name:"Shinkansen Kyoto → Hiroshima",tags:[]},
-     {id:"f6b",time:"9:00am",name:"Atomic Bomb Dome + Peace Memorial Park",tags:[]},
-     {id:"f6c",time:"10:00am",name:"Peace Memorial Museum",tags:[]},
-     {id:"f6d",time:"1:00pm",name:"Okonomimura — Hiroshima-yaki",tags:[]},
-     {id:"f6e",time:"2:30pm",name:"Miyajima — floating torii + Itsukushima Shrine",tags:[]},
-     {id:"f6f",time:"Optional",name:"Simose Art Museum — Otake",tags:[]},
-     {id:"f6g",time:"4:30pm",name:"Daisho-in Temple — Miyajima",tags:[]},
-     {id:"f6h",time:"6:30pm",name:"Shinkansen Hiroshima → Kyoto",tags:[]},
+     {id:"f6a",time:"7:00am",name:"Shinkansen Kyoto → Hiroshima",note:"~50 min. JR Pass. Tram to Peace Park 15 min from Hiroshima station.",tags:[]},
+     {id:"f6b",time:"9:00am",name:"Atomic Bomb Dome + Peace Memorial Park",note:"Approach from the river side on foot. 30 min before the museum.",tags:[]},
+     {id:"f6c",time:"10:00am",name:"Peace Memorial Museum",note:"One of the most important museums in the world. Allow 2.5-3 hours.",tags:[]},
+     {id:"f6d",time:"1:00pm",name:"Okonomimura — Hiroshima-yaki",note:"6-floor building of okonomiyaki stalls. Hiroshima-style with noodles inside. The definitive Hiroshima lunch.",tags:[]},
+     {id:"f6e",time:"2:30pm",name:"Miyajima — floating torii + Itsukushima Shrine",note:"JR train + ferry both covered by JR Pass. High tide 2-5pm is ideal — torii appears to float. Allow 2 hours.",tags:[]},
+     {id:"f6f",time:"Optional",name:"Simose Art Museum — Otake",note:"World's Most Beautiful Museum 2024 (Prix Versailles). Shigeru Ban. 8 glass pavilions on water. 40 min JR + 10 min bus from Hiroshima. 30 min from Miyajima direction. Add this if you start Hiroshima early.",tags:[]},
+     {id:"f6g",time:"4:30pm",name:"Daisho-in Temple — Miyajima",note:"10-min walk from shrine. Most atmospheric Buddhist temple on the island. Almost no tourists.",tags:[]},
+     {id:"f6h",time:"6:30pm",name:"Shinkansen Hiroshima → Kyoto",note:"Arrive Kyoto ~7:45pm. Last evening in Kyoto.",tags:[]},
    ],
    choices:[
      {label:"Dinner — last Kyoto night",pick:1,options:[
-       {id:"d6a",name:"Miyoshi Gion",note:"If not done yet. DO NOT MISS. Wagyu kaiseki. Ta…",tags:["YOU","OMAKASE","BOOK"]},
-       {id:"d6b",name:"Rohan — Gion",note:"Post-Kikunoi chef, izakaya. Saba sando. Easy la…",tags:[]},
+       {id:"d6a",name:"Miyoshi Gion",note:"If not done yet. DO NOT MISS. Wagyu kaiseki. TableAll.",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d6b",name:"Rohan — Gion",note:"Post-Kikunoi chef, izakaya. Saba sando. Easy late arrival, no reservation.",tags:[]},
        {id:"d6c",name:"Bee's Knees — nightcap",note:"Yellow door. Close Kyoto properly.",tags:["NG","SV"]},
-       {id:"d6d",name:"Rest — long and emotional day",note:"Hiroshima is heavy. Sometimes early night is ri…",tags:[]},
+       {id:"d6d",name:"Rest — long and emotional day",note:"Hiroshima is heavy. Sometimes early night is right.",tags:[]},
      ]},
    ]},
   {date:"Nov 19",title:"Kinkaku-ji · Garden of Fine Arts → Naoshima",hotel:"Benesse House",
    fixed:[
-     {id:"f7a",time:"9:00am",name:"Kinkaku-ji — Golden Temple",tags:[]},
-     {id:"f7b",time:"10:00am",name:"Garden of Fine Arts — Kitayama",tags:[]},
-     {id:"f7c",time:"11:30am",name:"Shinkansen Kyoto → Okayama",tags:[]},
-     {id:"f7d",time:"1:30pm",name:"Ferry Uno → Miyanoura Port, Naoshima",tags:[]},
-     {id:"f7e",time:"2:30pm",name:"Art House Project — Honmura village",tags:["BOOK"]},
-     {id:"f7f",time:"5:00pm",name:"Check into Benesse House",tags:[]},
-     {id:"f7g",time:"Evening",name:"Setomae Sushi Nagi — Naoshima (CONFIRMED)",tags:[]},
+     {id:"f7a",time:"9:00am",name:"Kinkaku-ji — Golden Temple",note:"9am opening. Gold leaf reflected in Mirror Lake. November maple at peak. ¥500.",tags:[]},
+     {id:"f7b",time:"10:00am",name:"Garden of Fine Arts — Kitayama",note:"Tadao Ando. Monet, Da Vinci on ceramic tiles. Almost no tourists. Near Kinkaku-ji.",tags:[]},
+     {id:"f7c",time:"11:30am",name:"Shinkansen Kyoto → Okayama",note:"~50 min. JR Pass. Then JR Uno Line to Uno Station ~50 min.",tags:[]},
+     {id:"f7d",time:"1:30pm",name:"Ferry Uno → Miyanoura Port, Naoshima",note:"20 min. 300 yen. Not JR Pass. Rent bikes at port.",tags:[]},
+     {id:"f7e",time:"2:30pm",name:"Art House Project — Honmura village",note:"Buy tickets at Honmura Lounge. Turrell (Backside of the Moon), Sugimoto (Ango Shrine), Miyajima. Allow 2 hours.",tags:["BOOK"]},
+     {id:"f7f",time:"5:00pm",name:"Check into Benesse House",note:"Free shuttle from Honmura. Sea view rooms. Kusama sculptures along coast path at dusk.",tags:[]},
+     {id:"f7g",time:"Evening",name:"Setomae Sushi Nagi — Naoshima (CONFIRMED)",note:"Freshest Seto Inland Sea fish. Small counter. Confirmed booking via Benesse concierge.",tags:[]},
    ],
    choices:[
      {label:"Morning coffee before Kinkaku-ji",pick:1,options:[
-       {id:"m7a",name:"WIFE & HUSBAND — Kitaoji",note:"Real couple. Pour-over. Honey cheese toast. Nea…",tags:["YOU","ARTHUR","BOOK"]},
+       {id:"m7a",name:"WIFE & HUSBAND — Kitaoji",note:"Real couple. Pour-over. Honey cheese toast. Near Kinkaku-ji. Phone: 075-201-7324.",tags:["YOU","ARTHUR","BOOK"]},
        {id:"m7b",name:"Skip — straight to Kinkaku-ji at 9am",note:"9am is the best light. Don't delay.",tags:[]},
      ]},
      {label:"Afternoon art on Naoshima (before dinner)",pick:1,options:[
-       {id:"a7a",name:"Valley Gallery — Yoshitomo Nara",note:"Oval concrete in the hillside. Natural light on…",tags:[]},
+       {id:"a7a",name:"Valley Gallery — Yoshitomo Nara",note:"Oval concrete in the hillside. Natural light only. Silent. 15 min bike.",tags:[]},
        {id:"a7b",name:"Lee Ufan Museum",note:"Ando + minimal mark-making. 15 min from Benesse.",tags:[]},
-       {id:"a7c",name:"Benesse House Museum",note:"The art collection you're sleeping inside. Sea …",tags:[]},
+       {id:"a7c",name:"Benesse House Museum",note:"The art collection you're sleeping inside. Sea view terrace.",tags:[]},
        {id:"a7d",name:"Rest — onsen + sea view",note:"Save energy. Setomae is tonight.",tags:[]},
      ]},
    ]},
   {date:"Nov 20",title:"Naoshima · Chichu · Lee Ufan → Spontaneous day",hotel:"Flexible",
    fixed:[
-     {id:"f8a",time:"9:00am",name:"Chichu Art Museum",tags:["BOOK"]},
-     {id:"f8b",time:"11:30am",name:"Lee Ufan Museum",tags:[]},
-     {id:"f8c",time:"12:30pm",name:"Valley Gallery — Yoshitomo Nara",tags:[]},
-     {id:"f8d",time:"2:00pm",name:"Ferry Naoshima → Uno Port",tags:[]},
+     {id:"f8a",time:"9:00am",name:"Chichu Art Museum",note:"Book chichu.jp in advance. 5 Monets in natural light only. Turrell Skyspace. Walter De Maria. Allow 2 hours.",tags:["BOOK"]},
+     {id:"f8b",time:"11:30am",name:"Lee Ufan Museum",note:"15 min shuttle. Ando + Lee Ufan. Silence as medium. 1 hour.",tags:[]},
+     {id:"f8c",time:"12:30pm",name:"Valley Gallery — Yoshitomo Nara",note:"If not done Nov 19. Oval concrete, natural light only.",tags:[]},
+     {id:"f8d",time:"2:00pm",name:"Ferry Naoshima → Uno Port",note:"20 min. Then decide where to go.",tags:[]},
    ],
    choices:[
      {label:"Lunch — last on Naoshima",pick:1,options:[
        {id:"l8a",name:"Benesse House terrace café",note:"Simple, fresh, sea view. Before the ferry.",tags:[]},
-       {id:"l8b",name:"Umi no Ie — Miyaura port",note:"Local izakaya at the ferry terminal. Fresh octo…",tags:[]},
-       {id:"l8c",name:"Eat at Okayama station",note:"Skip island lunch. Excellent ekiben (station be)…",tags:[]},
+       {id:"l8b",name:"Umi no Ie — Miyaura port",note:"Local izakaya at the ferry terminal. Fresh octopus, sea bream.",tags:[]},
+       {id:"l8c",name:"Eat at Okayama station",note:"Skip island lunch. Excellent ekiben (station bento) at Okayama.",tags:[]},
      ]},
      {label:"Spontaneous Nov 20 — where to?",pick:1,options:[
-       {id:"s8a",name:"Straight to Tokyo — arrive early evening",note:"Okayama → Nozomi → Tokyo ~3h45. Arrive Yuen Bet…",tags:[]},
-       {id:"s8b",name:"Ukai Toriyama — Mt Takao + dinner",note:"Okayama → Tokyo → Keio Line Takaosanguchi (55 m)…",tags:["BOOK"]},
-       {id:"s8c",name:"Stop in Osaka for the evening",note:"Okayama → Osaka ~45 min. Dotonbori, Namba, Shin…",tags:[]},
-       {id:"s8d",name:"Stop in Kyoto — one last time",note:"Okayama → Kyoto ~45 min. Afternoon in Gion, Bee…",tags:[]},
-       {id:"s8e",name:"Hakone — onsen with Fuji view",note:"Okayama → Tokyo → Odakyu line to Hakone ~2h tot…",tags:[]},
+       {id:"s8a0",name:"Stop in Takamatsu — 1 night",note:"Naoshima → Takamatsu high-speed boat 30 min → check in. Evening: walk port area, Marugame-machi arcade, dinner in town.",tags:[]},
+      {id:"s8a",name:"Straight to Tokyo — arrive early evening",note:"Okayama → Nozomi → Tokyo ~3h45. Arrive Yuen Bettei ~7pm. First night in Tokyo II.",tags:[]},
+       {id:"s8b",name:"Ukai Toriyama — Mt Takao + dinner",note:"Okayama → Tokyo → Keio Line Takaosanguchi (55 min from Shinjuku). November foliage hike then dinner: irori charcoal chicken, 20,000sqm garden, private tatami. Book ahead.",tags:["BOOK"]},
+       {id:"s8c",name:"Stop in Osaka for the evening",note:"Okayama → Osaka ~45 min. Dotonbori, Namba, Shinsekai. Takoyaki, kushikatsu, standing bars. Shinkansen to Tokyo next morning.",tags:[]},
+       {id:"s8d",name:"Stop in Kyoto — one last time",note:"Okayama → Kyoto ~45 min. Afternoon in Gion, Bee's Knees one last time. Night train to Tokyo.",tags:[]},
+       {id:"s8e",name:"Hakone — onsen with Fuji view",note:"Okayama → Tokyo → Odakyu line to Hakone ~2h total. Overnight ryokan, Fuji views, outdoor onsen.",tags:[]},
      ]},
      {label:"Dinner — depending on route",pick:1,options:[
-       {id:"d8a",name:"Tokyo — Virtù for arrival drinks",note:"39th floor Four Seasons Otemachi. Asia's 50 Bes…",tags:[]},
-       {id:"d8b",name:"Osaka — Dotonbori street food",note:"Takoyaki, okonomiyaki, kushikatsu at Daruma. Lo…",tags:[]},
+       {id:"d8a",name:"Tokyo — Virtù for arrival drinks",note:"39th floor Four Seasons Otemachi. Asia's 50 Best Bars. The Tokyo II re-entry.",tags:[]},
+       {id:"d8b",name:"Osaka — Dotonbori street food",note:"Takoyaki, okonomiyaki, kushikatsu at Daruma. Loud, fun, cheap.",tags:[]},
        {id:"d8c",name:"Kyoto — Bee's Knees farewell",note:"Yellow door one last time.",tags:["NG","SV"]},
-       {id:"d8d",name:"Hakone — kaiseki at the ryokan",note:"Seasonal kaiseki included in most Hakone ryokan…",tags:[]},
+       {id:"d8d",name:"Hakone — kaiseki at the ryokan",note:"Seasonal kaiseki included in most Hakone ryokan stays.",tags:[]},
      ]},
    ]},
   {date:"Nov 21",title:"Daita · Gotokuji · Shimokitazawa Creative Day",hotel:"Yuen Bettei Daita",
    fixed:[
-     {id:"f9a",time:"Morning",name:"Japanese breakfast + outdoor onsen — Yuen Bettei",tags:[]},
-     {id:"f9b",time:"9:00am",name:"Gotokuji Temple",tags:[]},
-     {id:"f9c",time:"10:30am",name:"Walk back through Daita",tags:["NG"]},
-     {id:"f9d",time:"11:30am",name:"Shimokitazawa coffee",tags:["NG"]},
-     {id:"f9e",time:"12:30–3:00pm",name:"Shimokitazawa vintage circuit",tags:["NG"]},
-     {id:"f9f",time:"3:00–5:00pm",name:"Record store circuit",tags:["SV"]},
-     {id:"f9g",time:"5:30pm",name:"Back to Yuen Bettei",tags:[]},
+     {id:"f9a0",time:"If in Takamatsu",name:"Takamatsu morning → Tokyo",note:"Isamu Noguchi Museum (book ahead, 10am–5pm, Tue–Sun) — reserve in advance at isamunoguchi.org. Then Ritsurin Garden (Nov maples, one of Japan's finest landscape gardens, 2 hours). Shikokumura open-air museum if time. Marine Liner → Okayama → Nozomi → Yuen Bettei arrive ~7–8pm. Loses the Shimokitazawa afternoon.",tags:["BOOK"]},
+     {id:"f9a",time:"Morning",name:"Japanese breakfast + outdoor onsen — Yuen Bettei",note:"No rush. Enjoy the ryokan and the quiet Daita neighbourhood before Shimokitazawa wakes up.",tags:[]},
+     {id:"f9b",time:"9:00am",name:"Gotokuji Temple",note:"Original lucky cat temple. Quiet residential Tokyo, 12-min from Yuen Bettei. Go early before the day starts.",tags:[]},
+     {id:"f9c",time:"10:30am",name:"Walk back through Daita",note:"Small streets, calm houses, local cafés. This is the slower Tokyo contrast to Ginza and Aoyama.",tags:["NG"]},
+     {id:"f9d",time:"11:30am",name:"Shimokitazawa coffee",note:"Ogawa Coffee Laboratory, Beasty Coffee or Sidewalk Coffee. Pick one and keep the day easy.",tags:["NG"]},
+     {id:"f9e",time:"12:30–3:00pm",name:"Shimokitazawa vintage circuit",note:"New York Joe Exchange · BIG TIME · AULD LANG SUN · Sui Vintage · TreFacStyle. Mix curated stores with treasure-hunt shops.",tags:["NG"]},
+     {id:"f9f",time:"3:00–5:00pm",name:"Record store circuit",note:"Disk Union · JET SET · Jazzy Sport. Add a short coffee break if needed.",tags:["SV"]},
+     {id:"f9g",time:"5:30pm",name:"Back to Yuen Bettei",note:"Onsen, rest and change before dinner. Keep the evening easy.",tags:[]},
    ],
    choices:[
      {label:"Lunch — Shimokitazawa area",pick:1,options:[
-       {id:"l9a",name:"Shirohige's Cream Puff Factory",note:"Only Totoro-licensed café. Light lunch or snack…",tags:[]},
-       {id:"l9b",name:"Ogawa Coffee Laboratory — Shimokitazawa",note:"Kyoto's Ogawa Coffee brand concept. Good for co…",tags:[]},
-       {id:"l9c",name:"Beasty Coffee — Shimokitazawa",note:"Quality local roaster with a stronger neighbour…",tags:[]},
-       {id:"l9d",name:"Casual local lunch",note:"Leave open: ramen, curry, izakaya lunch or what…",tags:[]},
+       {id:"l9a",name:"Shirohige's Cream Puff Factory",note:"Only Totoro-licensed café. Light lunch or snack while vintage shopping.",tags:[]},
+       {id:"l9b",name:"Ogawa Coffee Laboratory — Shimokitazawa",note:"Kyoto's Ogawa Coffee brand concept. Good for coffee + calm interiors.",tags:[]},
+       {id:"l9c",name:"Beasty Coffee — Shimokitazawa",note:"Quality local roaster with a stronger neighbourhood feel.",tags:[]},
+       {id:"l9d",name:"Casual local lunch",note:"Leave open: ramen, curry, izakaya lunch or whatever looks good while wandering.",tags:[]},
      ]},
      {label:"Vintage emphasis",pick:1,options:[
-       {id:"v9a",name:"Curated vintage",note:"AULD LANG SUN + Sui Vintage. Better if you want…",tags:["NG"]},
-       {id:"v9b",name:"Treasure-hunt vintage",note:"New York Joe Exchange + BIG TIME + TreFacStyle.…",tags:[]},
-       {id:"v9c",name:"Mixed circuit",note:"Start curated, then do one treasure-hunt shop. …",tags:["YOU"]},
+       {id:"v9a",name:"Curated vintage",note:"AULD LANG SUN + Sui Vintage. Better if you want a cleaner edit and fewer piles.",tags:["NG"]},
+       {id:"v9b",name:"Treasure-hunt vintage",note:"New York Joe Exchange + BIG TIME + TreFacStyle. More fun, more chaotic, better for bargains.",tags:[]},
+       {id:"v9c",name:"Mixed circuit",note:"Start curated, then do one treasure-hunt shop. The best balance.",tags:["YOU"]},
      ]},
      {label:"Record store emphasis",pick:1,options:[
-       {id:"r9a",name:"Disk Union Shimokitazawa",note:"The essential stop. Broad vinyl selection, good…",tags:["SV"]},
-       {id:"r9b",name:"JET SET Shimokitazawa",note:"Best for electronic, hip-hop, indie and new rel…",tags:["SV"]},
-       {id:"r9c",name:"Jazzy Sport Shimokitazawa",note:"Jazz, soul, hip-hop and beat culture. Best musi…",tags:["SV"]},
+       {id:"r9a",name:"Disk Union Shimokitazawa",note:"The essential stop. Broad vinyl selection, good for digging.",tags:["SV"]},
+       {id:"r9b",name:"JET SET Shimokitazawa",note:"Best for electronic, hip-hop, indie and new releases.",tags:["SV"]},
+       {id:"r9c",name:"Jazzy Sport Shimokitazawa",note:"Jazz, soul, hip-hop and beat culture. Best music-lover stop.",tags:["SV"]},
      ]},
      {label:"Dinner — easy Tokyo II",pick:1,options:[
-       {id:"d9a",name:"Ahiru Store — Tomigaya",note:"Natural wine, casual plates, local mood. Best n…",tags:["NG"]},
-       {id:"d9b",name:"Toriyoshi — Nakameguro (walk-in)",note:"Casual yakitori. Arrive early if you want to tr…",tags:[]},
-       {id:"d9c",name:"Ginza Torishige",note:"Since 1931. 120 seats, no stress booking. Prix-…",tags:[]},
-       {id:"d9d",name:"Jambo Hanare",note:"Fun wagyu night if booked. Less ceremonial than…",tags:["YOU","BOOK"]},
-       {id:"d9e",name:"Cignale Enoteca",note:"Refined but relaxed. Keep for either Nov 21 or …",tags:["YOU","OMAKASE","BOOK"]},
-       {id:"d9f",name:"Sushi Kojima",note:"Elegant sushi option if you want another seriou…",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d9a",name:"Ahiru Store — Tomigaya",note:"Natural wine, casual plates, local mood. Best no-rush dinner if you want easy.",tags:["NG"]},
+       {id:"d9b",name:"Toriyoshi — Nakameguro (walk-in)",note:"Casual yakitori. Arrive early if you want to try without stress.",tags:[]},
+       {id:"d9c",name:"Ginza Torishige",note:"Since 1931. 120 seats, no stress booking. Prix-fixe 7,100 yen. Signature dry curry finale.",tags:[]},
+       {id:"d9d",name:"Jambo Hanare",note:"Fun wagyu night if booked. Less ceremonial than omakase.",tags:["YOU","BOOK"]},
+       {id:"d9e",name:"Cignale Enoteca",note:"Refined but relaxed. Keep for either Nov 21 or Nov 22, not both.",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d9f",name:"Sushi Kojima",note:"Elegant sushi option if you want another serious counter after Amamoto.",tags:["YOU","OMAKASE","BOOK"]},
      ]},
      {label:"Listening bar — stay local",pick:1,options:[
-       {id:"n9a",name:"Little Soul Café — Shimokitazawa",note:"14,000+ records. The most natural ending to thi…",tags:["SV","NG"]},
+       {id:"n9a",name:"Little Soul Café — Shimokitazawa",note:"14,000+ records. The most natural ending to this day.",tags:["SV","NG"]},
        {id:"n9b",name:"King Biscuit — Shimokitazawa",note:"Blues and soul. Local, cult, less polished.",tags:["SV"]},
-       {id:"n9c",name:"Bar Record — Shimokitazawa",note:"Intimate vinyl listening bar. Easy if you want …",tags:["SV"]},
-       {id:"n9d",name:"Early night + onsen",note:"Also a very good choice after Kyoto, Hiroshima …",tags:[]},
+       {id:"n9c",name:"Bar Record — Shimokitazawa",note:"Intimate vinyl listening bar. Easy if you want to stay near the hotel.",tags:["SV"]},
+       {id:"n9d",name:"Early night + onsen",note:"Also a very good choice after Kyoto, Hiroshima and Naoshima.",tags:[]},
      ]},
    ]},
   {date:"Nov 22",title:"Nakameguro · Daikanyama · Easy final dinner",hotel:"Yuen Bettei Daita",
    fixed:[
-     {id:"f10a",time:"9:00am",name:"Slow breakfast + onsen — Yuen Bettei",tags:[]},
-     {id:"f10b",time:"10:30am",name:"Nakameguro stroll",tags:["NG"]},
-     {id:"f10c",time:"1:00pm",name:"Daikanyama T-Site",tags:["NG"]},
-     {id:"f10d",time:"Optional 3:30pm",name:"Final beauty / gift top-up",tags:["YOU"]},
-     {id:"f10e",time:"5:30pm",name:"Back to Yuen Bettei",tags:[]},
+     {id:"f10a",time:"9:00am",name:"Slow breakfast + onsen — Yuen Bettei",note:"No early museum. Pack a little, enjoy the ryokan, keep the final day soft.",tags:[]},
+     {id:"f10b",time:"10:30am",name:"Nakameguro stroll",note:"Meguro River, Onibus Coffee, Cowbooks, Epulor and small boutiques. Beautiful final neighbourhood without pressure.",tags:["NG"]},
+     {id:"f10c",time:"1:00pm",name:"Daikanyama T-Site",note:"Books, magazines, architecture, stationery and coffee. Very easy from Nakameguro.",tags:["NG"]},
+     {id:"f10d",time:"Optional 3:30pm",name:"Final beauty / gift top-up",note:"Only if needed: MEGA Don Quijote Shibuya, @cosme Tokyo or LOFT. Otherwise skip and go back to the onsen.",tags:["YOU"]},
+     {id:"f10e",time:"5:30pm",name:"Back to Yuen Bettei",note:"Onsen, pack luggage, change for dinner. Pre-book Haneda taxi for tomorrow morning.",tags:[]},
    ],
    choices:[
      {label:"Lunch — keep it easy",pick:1,options:[
-       {id:"l10a",name:"Café Accueil Ebisu — pancakes",note:"Local crowd, seasonal pancakes, between Daikany…",tags:[]},
+       {id:"l10a",name:"Café Accueil Ebisu — pancakes",note:"Local crowd, seasonal pancakes, between Daikanyama and Ebisu. Book via TableCheck if you want certainty.",tags:[]},
        {id:"l10b",name:"Henry's Burger — Daikanyama",note:"100% Kuroge wagyu. Easy, satisfying, no long meal.",tags:[]},
-       {id:"l10c",name:"Pizza Marumo — Ebisu",note:"Excellent pizza if booked. Good final casual lu…",tags:["BOOK"]},
-       {id:"l10d",name:"Light lunch / café only",note:"Best if dinner is serious. Keep the afternoon r…",tags:[]},
+       {id:"l10c",name:"Pizza Marumo — Ebisu",note:"Excellent pizza if booked. Good final casual lunch.",tags:["BOOK"]},
+       {id:"l10d",name:"Light lunch / café only",note:"Best if dinner is serious. Keep the afternoon relaxed.",tags:[]},
      ]},
      {label:"Tokyo beauty / Don Quijote timing",pick:1,options:[
-       {id:"b10a",name:"Tokyo I — Nov 16 beauty run",note:"Isetan Beauty + Matsumoto Kiyoshi + MEGA Don Qu…",tags:["YOU"]},
-       {id:"b10b",name:"Tokyo II — Nov 22 top-up",note:"Use only for snacks, gifts and forgotten items.…",tags:[]},
-       {id:"b10c",name:"Split strategy",note:"Tokyo I = cosmetics/skincare. Tokyo II = snacks…",tags:["YOU"]},
-       {id:"b10d",name:"Skip today",note:"If everything was bought in Tokyo I, keep Nov 2…",tags:[]},
+       {id:"b10a",name:"Tokyo I — Nov 16 beauty run",note:"Isetan Beauty + Matsumoto Kiyoshi + MEGA Don Quijote Shibuya before Kyoto. Best for cosmetics and skincare.",tags:["YOU"]},
+       {id:"b10b",name:"Tokyo II — Nov 22 top-up",note:"Use only for snacks, gifts and forgotten items. Don’t make the last day a shopping mission.",tags:[]},
+       {id:"b10c",name:"Split strategy",note:"Tokyo I = cosmetics/skincare. Tokyo II = snacks/gifts. This keeps Nov 22 easy.",tags:["YOU"]},
+       {id:"b10d",name:"Skip today",note:"If everything was bought in Tokyo I, keep Nov 22 as Nakameguro + Daikanyama + onsen.",tags:[]},
      ]},
      {label:"Final dinner — all good options, no rush",pick:1,options:[
-       {id:"d10a",name:"Cignale Enoteca",note:"Best overall finale: refined, unique, Tokyo-onl…",tags:["YOU","OMAKASE","BOOK"]},
-       {id:"d10b",name:"Sushi Kojima",note:"Best sushi finale if you want one more elegant …",tags:["YOU","OMAKASE","BOOK"]},
-       {id:"d10c",name:"Jambo Hanare",note:"Best fun finale: wagyu, lively, less ceremonial…",tags:["YOU","BOOK"]},
-       {id:"d10d",name:"Ahiru Store — Tomigaya",note:"Best relaxed finale: natural wine and casual pl…",tags:["NG"]},
-       {id:"d10e",name:"Matoi Ginza — wagyu kappo",note:"Excellent and easier to book. Former Aman chef,…",tags:["BOOK"]},
-       {id:"d10f",name:"Pigneto — Four Seasons Otemachi",note:"Best view/comfort option: Italian terrace, Impe…",tags:["YOU"]},
-       {id:"d10g",name:"Ginza Torishige",note:"Easy yakitori classic since 1931. Reliable if y…",tags:[]},
-       {id:"d10h",name:"Light dinner + Gen Yamamoto",note:"Cocktails become the main event. Good if you wa…",tags:["YOU","BOOK"]},
+       {id:"d10a",name:"Cignale Enoteca",note:"Best overall finale: refined, unique, Tokyo-only, but still warm and relaxed.",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d10b",name:"Sushi Kojima",note:"Best sushi finale if you want one more elegant counter after Amamoto.",tags:["YOU","OMAKASE","BOOK"]},
+       {id:"d10c",name:"Jambo Hanare",note:"Best fun finale: wagyu, lively, less ceremonial than a tasting menu.",tags:["YOU","BOOK"]},
+       {id:"d10d",name:"Ahiru Store — Tomigaya",note:"Best relaxed finale: natural wine and casual plates. Feels local and low-pressure.",tags:["NG"]},
+       {id:"d10e",name:"Matoi Ginza — wagyu kappo",note:"Excellent and easier to book. Former Aman chef, wagyu-focused omakase near Ginza.",tags:["BOOK"]},
+       {id:"d10f",name:"Pigneto — Four Seasons Otemachi",note:"Best view/comfort option: Italian terrace, Imperial Palace views, Virtù cocktails after.",tags:["YOU"]},
+       {id:"d10g",name:"Ginza Torishige",note:"Easy yakitori classic since 1931. Reliable if you want less reservation stress.",tags:[]},
+       {id:"d10h",name:"Light dinner + Gen Yamamoto",note:"Cocktails become the main event. Good if you want final night to feel special but not heavy.",tags:["YOU","BOOK"]},
      ]},
      {label:"Final drink of Japan",pick:1,options:[
-       {id:"n10a",name:"Benfiddich",note:"If booked. No menu, tiny room, memorable final …",tags:["BOOK"]},
-       {id:"n10b",name:"Gen Yamamoto",note:"Omakase cocktail tasting, seasonal produce, cal…",tags:["YOU","NG","BOOK"]},
-       {id:"n10c",name:"Bar Martha — Ebisu",note:"Vinyl listening goodbye. No photos, 1970s Tanno…",tags:["SV","NG"]},
-       {id:"n10d",name:"Studio Mule — Shibuya",note:"Natural wine + vinyl if you want a softer final…",tags:["SV"]},
-       {id:"n10e",name:"Back to Yuen Bettei",note:"Early Haneda departure tomorrow. No shame in en…",tags:[]},
+       {id:"n10a",name:"Benfiddich",note:"If booked. No menu, tiny room, memorable final Tokyo drink.",tags:["BOOK"]},
+       {id:"n10b",name:"Gen Yamamoto",note:"Omakase cocktail tasting, seasonal produce, calm and precise. Book 30 days out.",tags:["YOU","NG","BOOK"]},
+       {id:"n10c",name:"Bar Martha — Ebisu",note:"Vinyl listening goodbye. No photos, 1970s Tannoy, jazz.",tags:["SV","NG"]},
+       {id:"n10d",name:"Studio Mule — Shibuya",note:"Natural wine + vinyl if you want a softer final bar.",tags:["SV"]},
+       {id:"n10e",name:"Back to Yuen Bettei",note:"Early Haneda departure tomorrow. No shame in ending with onsen and sleep.",tags:[]},
      ]},
    ]},
   {date:"Nov 23",title:"Depart 9:05am ✈️ CDG",hotel:"Depart",
    fixed:[
-     {id:"f11a",time:"4:30am",name:"Wake + breakfast box",tags:[]},
-     {id:"f11b",time:"5:45am",name:"Pre-booked taxi to Haneda",tags:[]},
-     {id:"f11c",time:"Gate",name:"Last onigiri from 7-Eleven",tags:[]},
+     {id:"f11a",time:"4:30am",name:"Wake + breakfast box",note:"Ask Yuen Bettei the night before.",tags:[]},
+     {id:"f11b",time:"5:45am",name:"Pre-booked taxi to Haneda",note:"~40 min. ~5,500 yen. Book with hotel.",tags:[]},
+     {id:"f11c",time:"Gate",name:"Last onigiri from 7-Eleven",note:"The thing you'll miss most when you land.",tags:[]},
    ],
    choices:[]},
 ];
 
-const BUYS = [
-  {cat:"🍵 Coffee & tea",items:[
-    {name:"Glitch Coffee beans",note:"Single origin light roast. Ginza or Jimbocho. B…",city:"Tokyo"},
-    {name:"Onibus Coffee beans",note:"Specialty roaster, Nakameguro. Great for gifts.",city:"Tokyo"},
-    {name:"Iyoshi Cola",note:"Japanese craft cola — complex, spiced, adult. F…",city:"Tokyo"},
-    {name:"Hario V60 dripper or carafe",note:"Hario's own café in Higashiyama. Direct from th…",city:"Kyoto"},
-    {name:"Ogawa Coffee beans",note:"Kyoto's most respected coffee house. Shimokitaz…",city:"Both"},
-  ]},
-  {cat:"🧴 Beauty & pharmacy",items:[
-    {name:"Hada Labo Gokujyun lotion",note:"Japan's #1 hyaluronic acid toner. Matsumoto Kiy…",city:"Tokyo"},
-    {name:"Biore UV Aqua Rich sunscreen",note:"Japan formulation is lighter and better than ex…",city:"Tokyo"},
-    {name:"Curél face cream",note:"Best Japanese gentle moisturiser. Only from Mat…",city:"Tokyo"},
-    {name:"Decorté AQ moisturiser",note:"Japan's quiet luxury skincare. Counter at Iseta…",city:"Tokyo"},
-    {name:"Kiehl's Japan exclusives",note:"Japan-only formulas not available elsewhere. Ha…",city:"Tokyo"},
-    {name:"Canmake eyeshadow palettes",note:"Under 1,000 yen. Best affordable Japanese makeu…",city:"Tokyo"},
-    {name:"Three Aoyama facial oil",note:"Japanese organic. Minimalist Aoyama flagship. T…",city:"Tokyo"},
-    {name:"Lion Top Stain Remover",note:"Japan's legendary stain remover. Works on every…",city:"Tokyo"},
-  ]},
-  {cat:"🏺 Craft & design",items:[
-    {name:"Kaikado tea caddy",note:"130 steps by hand. Since 1875. Bring a specific…",city:"Kyoto"},
-    {name:"Aritsugu knife",note:"Since 1560. Nishiki Market. Name engraved while…",city:"Kyoto"},
-    {name:"Kamiji Kakimoto washi paper",note:"Finest washi for gifting, writing, wrapping. Te…",city:"Kyoto"},
-    {name:"APFR fragrance",note:"Hand-crafted home fragrance. 120-year townhouse…",city:"Kyoto"},
-    {name:"Lisn incense",note:"150+ scents from 30 yen/stick. Customize your o…",city:"Kyoto"},
-    {name:"Traditional Crafts Aoyama Square",note:"100+ craft types in one place. 3-min from Aoyam…",city:"Tokyo"},
-  ]},
-  {cat:"🧥 Fashion & vintage",items:[
-    {name:"Taiga Takahashi piece",note:"Gion, Kyoto. Back alley off Hanamikoji. Vintage…",city:"Kyoto"},
-    {name:"Vintage QOO Omotesando",note:"6,000 items. Chanel B1F. Best archive luxury se…",city:"Tokyo"},
-    {name:"DSM Ginza exclusive",note:"CDG, Alaïa, The Row. Japan-exclusive colourways…",city:"Tokyo"},
-    {name:"Lemaire Ebisu",note:"1960s former residence converted to store. Shoj…",city:"Tokyo"},
-  ]},
-  {cat:"🍫 Food & drink to take home",items:[
-    {name:"Kit Kat Japan flavours",note:"Matcha, sake, strawberry, regional editions. Do…",city:"Tokyo"},
-    {name:"Calbee regional chips",note:"Tokyo, Kyoto, Hiroshima regional flavours. Conv…",city:"Both"},
-    {name:"Japanese whisky mini bottles",note:"Yamazaki, Hibiki, Nikka. Duty-free at Haneda. E…",city:"Airport"},
-    {name:"Matcha powder — Marukyu Koyamaen",note:"The reference matcha for cooking and drinking. …",city:"Kyoto"},
-    {name:"Nishiki pickles — tsukemono",note:"Bring a small selection home. Nishiki Market. A…",city:"Kyoto"},
-  ]},
-  {cat:"📚 Books & stationery",items:[
-    {name:"Daikanyama T-Site art book",note:"Find something you can't get anywhere else. Pho…",city:"Tokyo"},
-    {name:"Cowbooks Nakameguro",note:"Curated second-hand. One perfect object.",city:"Tokyo"},
-    {name:"Hobonichi Techo",note:"Japan's most beloved planner/journal. Flagship …",city:"Tokyo"},
-  ]},
-];
 
-
-// Storage keys
 const KEY="jp26_v5";
 
 // Helpers
@@ -630,24 +620,36 @@ function TodayView({notes,setNotes,kept}) {
       <div><div style={{fontFamily:"monospace",fontSize:"10px",color:GOLD,letterSpacing:"0.1em",textTransform:"uppercase",marginBottom:"4px"}}>{day?.date} · {day?.hotel}</div><div style={{fontSize:"1rem",color:DARK,fontWeight:"500",lineHeight:1.3}}>{day?.title}</div></div>
       {w&&<div style={{textAlign:"right",flexShrink:0,paddingLeft:"12px"}}><div style={{fontSize:"1.8rem"}}>{w.icon}</div><div style={{fontFamily:"monospace",fontSize:"10px",color:GOLD}}>{w.lo}–{w.hi}°C</div><div style={{fontSize:"10px",color:MID,marginTop:"2px",maxWidth:"90px",lineHeight:1.3}}>{w.note}</div></div>}
     </div>
-    {dk.length>0&&<div style={{marginBottom:"1rem"}}><div style={{fontFamily:"monospace",fontSize:"10px",color:GOLD,letterSpacing:"0.1em",textTransform:"uppercase",marginBottom:"8px"}}>Confirmed choices</div>{dk.map((k,i)=><div key={i} style={{display:"flex",alignItems:"center",gap:"8px",padding:"8px 0",borderBottom:"1px solid "+BORD}}><div style={{width:"8px",height:"8px",borderRadius:"50%",background:GRN,flexShrink:0}}/><PL name={k.name} style={{fontSize:"14px"}}/></div>)}</div>}
+    <div style={{marginBottom:"1rem"}}>
+      <div style={{fontFamily:"monospace",fontSize:"10px",color:GOLD,letterSpacing:"0.1em",textTransform:"uppercase",marginBottom:"8px"}}>Fixed programme</div>
+      {day?.fixed?.map((f,i)=><div key={i} style={{display:"flex",gap:"10px",padding:"8px 0",borderBottom:"1px solid "+BORD,alignItems:"flex-start"}}>
+        <div style={{fontFamily:"monospace",fontSize:"9px",color:MID,minWidth:"52px",paddingTop:"2px",flexShrink:0}}>{f.time}</div>
+        <div><div style={{fontSize:"13px",color:DARK,fontWeight:"500"}}>{f.name}</div>{f.note&&<div style={{fontSize:"11px",color:MID,fontStyle:"italic",marginTop:"2px",lineHeight:1.4}}>{f.note}</div>}</div>
+      </div>)}
+    </div>
+    {dk.length>0&&<div style={{marginBottom:"1rem"}}><div style={{fontFamily:"monospace",fontSize:"10px",color:GRN,letterSpacing:"0.1em",textTransform:"uppercase",marginBottom:"8px"}}>Your confirmed choices</div>{dk.map((k,i)=><div key={i} style={{display:"flex",alignItems:"center",gap:"8px",padding:"8px 0",borderBottom:"1px solid "+BORD}}><div style={{width:"8px",height:"8px",borderRadius:"50%",background:GRN,flexShrink:0}}/><PL name={k.name} style={{fontSize:"14px"}}/></div>)}</div>}
     <div><div style={{fontFamily:"monospace",fontSize:"10px",color:GOLD,letterSpacing:"0.1em",textTransform:"uppercase",marginBottom:"6px"}}>Journal</div><textarea value={notes[day?.date]||""} onChange={e=>setNotes(p=>({...p,[day.date]:e.target.value}))} placeholder="Write it here while it's fresh…" style={{width:"100%",minHeight:"100px",padding:"10px 12px",background:CARD,border:"1px solid "+BORD,borderRadius:"8px",fontFamily:"inherit",fontSize:"14px",color:DARK,lineHeight:1.6,resize:"vertical",outline:"none",boxSizing:"border-box"}}/></div>
   </div>;
 }
-function OCard({opt,state,onToggle,musts,toggleMust,onScratch,onMove}) {
+function OCard({opt,state,onToggle,musts,toggleMust,onScratch,onMove,isBooked,onBook,editMode,onEdit}) {
   const kept=state==="kept",isMust=musts?.[opt.id];
   return <div onClick={onToggle} style={{padding:"10px 12px",marginBottom:"6px",border:"1px solid "+(kept?GOLD:BORD),borderRadius:"6px",background:kept?"#FBF4E4":CARD,cursor:"pointer",minHeight:"44px",borderLeft:isMust?"3px solid "+RED:kept?"3px solid "+GOLD:"3px solid transparent"}}>
     <div style={{display:"flex",alignItems:"flex-start",gap:"8px"}}>
       <div style={{width:"16px",height:"16px",borderRadius:"50%",border:"2px solid "+(kept?GOLD:BORD),background:kept?GOLD:"transparent",display:"flex",alignItems:"center",justifyContent:"center",flexShrink:0,marginTop:"1px"}}>{kept&&<span style={{color:"#111",fontSize:"9px",fontWeight:"bold"}}>✓</span>}</div>
       <div style={{flex:1}}>
         <div style={{display:"flex",alignItems:"center",gap:"4px",flexWrap:"wrap",marginBottom:"2px"}}>
-          <PL name={opt.name} style={{fontSize:"13px"}}/>
+          {editMode
+            ? <input defaultValue={opt.name} onClick={e=>e.stopPropagation()} onBlur={e=>onEdit&&onEdit({...opt,name:e.target.value})} style={{fontFamily:"Georgia,serif",fontSize:"13px",border:"1px solid "+GOLD,borderRadius:"4px",padding:"2px 6px",background:"#FDFAF6",color:DARK,width:"100%"}}/>
+            : <PL name={opt.name} style={{fontSize:"13px"}}/>}
           {opt.tags?.map(t=><Tag key={t} type={t}/>)}
           <button onClick={e=>{e.stopPropagation();toggleMust&&toggleMust(opt.id);}} style={{background:"none",border:"none",cursor:"pointer",fontSize:"11px",color:isMust?RED:"#D0C8BC",padding:"0 2px"}}>⚑</button>
+          <button onClick={e=>{e.stopPropagation();onBook&&onBook(opt.id);}} style={{padding:"1px 6px",fontSize:"9px",fontFamily:"monospace",border:"1px solid "+(isBooked?"#6B8F71":BORD),borderRadius:"10px",background:isBooked?"#6B8F71":"transparent",color:isBooked?"#fff":MID,cursor:"pointer",letterSpacing:"0.05em"}}>{isBooked?"✓ BOOKED":"BOOK?"}</button>
           <button onClick={e=>{e.stopPropagation();onScratch();}} style={{background:"none",border:"none",cursor:"pointer",fontSize:"13px",color:"#D0C8BC",fontWeight:"300",padding:"0 2px"}} title="Remove → Archive">✕</button>
           <button onClick={e=>{e.stopPropagation();onMove();}} style={{background:"none",border:"none",cursor:"pointer",fontSize:"12px",color:"#D0C8BC",padding:"0 2px"}}>⇄</button>
         </div>
-        {opt.note&&<div style={{fontSize:"11px",color:MID,fontStyle:"italic",lineHeight:1.5}}>{opt.note}</div>}
+        {editMode
+        ? <textarea defaultValue={opt.note||""} placeholder="Add a note…" onClick={e=>e.stopPropagation()} onBlur={e=>onEdit&&onEdit({...opt,note:e.target.value})} style={{fontFamily:"Georgia,serif",fontSize:"11px",border:"1px solid "+BORD,borderRadius:"4px",padding:"4px 6px",background:"#FDFAF6",color:MID,marginTop:"4px",resize:"vertical",minHeight:"50px",width:"100%",lineHeight:1.4}}/>
+        : opt.note&&<div style={{fontSize:"11px",color:MID,fontStyle:"italic",lineHeight:1.5}}>{opt.note}</div>}
       </div>
     </div>
   </div>;
@@ -700,11 +702,15 @@ function AddFixed({onAdd}) {
     </div>
   </div>;
 }
-function BuildView({days,setDays,selections,setSelections,musts,setMusts,scratched,setScratched,hiddenFixed,setHiddenFixed,notes,setNotes}) {
+function BuildView({days,setDays,selections,setSelections,musts,setMusts,scratched,setScratched,hiddenFixed,setHiddenFixed,notes,setNotes,editMode,booked,setBooked}) {
   const [collapsed,setCollapsed]=useState({});
   const [moveSheet,setMoveSheet]=useState(null);
   const [editingFixed,setEditingFixed]=useState(null);
   const [editName,setEditName]=useState("");
+  const [addingOpt,setAddingOpt]=useState(null);
+  const [addingFixed,setAddingFixed]=useState(null);
+  const [addName,setAddName]=useState("");
+  const [addTime,setAddTime]=useState("");
   function toggleSelect(id,opts,pick1) {
     setSelections(prev=>{
       const next={...prev},cur=next[id]||"neutral";
@@ -735,8 +741,11 @@ function BuildView({days,setDays,selections,setSelections,musts,setMusts,scratch
               <div style={{fontFamily:"monospace",fontSize:"9px",color:MID,minWidth:"52px",paddingTop:"3px",textAlign:"right",flexShrink:0}}>{f.time}</div>
               <div style={{flex:1}}>
                 <div style={{display:"flex",alignItems:"center",gap:"4px",flexWrap:"wrap"}}>
-                  <PL name={f.name} style={{fontSize:"13px"}}/>
+                  {editMode
+                    ? <input defaultValue={f.name} onBlur={e=>setDays(ds=>ds.map(d=>({...d,fixed:d.fixed.map(fi=>fi.id===f.id?{...fi,name:e.target.value}:fi)})))} style={{fontFamily:"Georgia,serif",fontSize:"13px",border:"1px solid "+GOLD,borderRadius:"4px",padding:"2px 6px",background:"#FDFAF6",width:"100%",color:DARK}}/>
+                    : <PL name={f.name} style={{fontSize:"13px"}}/>}
                   {f.tags?.map(t=><Tag key={t} type={t}/>)}
+                  <button onClick={e=>{e.stopPropagation();setBooked(b=>({...b,[f.id]:!b[f.id]}));}} style={{padding:"1px 6px",fontSize:"9px",fontFamily:"monospace",border:"1px solid "+(booked[f.id]?"#6B8F71":BORD),borderRadius:"10px",background:booked[f.id]?"#6B8F71":"transparent",color:booked[f.id]?"#fff":MID,cursor:"pointer",letterSpacing:"0.05em"}}>{booked[f.id]?"✓ BOOKED":"BOOK?"}</button>
                   <button onClick={()=>setMusts(p=>({...p,[f.id]:!p[f.id]}))} style={{background:"none",border:"none",cursor:"pointer",fontSize:"11px",color:musts[f.id]?RED:"#D0C8BC",padding:"0 2px"}}>⚑</button>
                   <button onClick={()=>{setEditingFixed(f.id);setEditName(f.name);}} style={{background:"none",border:"none",cursor:"pointer",fontSize:"10px",color:"#D0C8BC",padding:"0 2px"}}>✎</button>
                   <button onClick={()=>setHiddenFixed(p=>({...p,[f.id]:true}))} style={{background:"none",border:"none",cursor:"pointer",fontSize:"13px",color:"#D0C8BC",fontWeight:"300",padding:"0 2px"}}>✕</button>
@@ -750,11 +759,30 @@ function BuildView({days,setDays,selections,setSelections,musts,setMusts,scratch
             </div>)}
             {day.fixed.filter(f=>hiddenFixed[f.id]).length>0&&<div style={{paddingLeft:"60px",marginTop:"4px"}}>{day.fixed.filter(f=>hiddenFixed[f.id]).map(f=><span key={f.id} style={{fontSize:"11px",color:MID,textDecoration:"line-through",marginRight:"8px"}}>{f.name} <button onClick={()=>setHiddenFixed(p=>({...p,[f.id]:false}))} style={{background:"none",border:"none",cursor:"pointer",color:GOLD,fontSize:"10px"}}>↩</button></span>)}</div>}
             <AddFixed onAdd={item=>setDays(prev=>prev.map(d=>d.date!==day.date?d:{...d,fixed:[...d.fixed,item]}))}/>
+            {editMode&&(addingFixed===day.date
+              ? <div style={{display:"flex",flexDirection:"column",gap:"6px",marginTop:"6px",padding:"8px",border:"1px solid "+GOLD,borderRadius:"6px",background:"#FDFAF6"}} onClick={e=>e.stopPropagation()}>
+                  <input autoFocus value={addName} onChange={e=>setAddName(e.target.value)} placeholder="Item name…" style={{padding:"6px 8px",border:"1px solid "+GOLD,borderRadius:"4px",fontFamily:"Georgia,serif",fontSize:"12px",color:DARK}}/>
+                  <input value={addTime} onChange={e=>setAddTime(e.target.value)} placeholder="Time (e.g. 9am, Morning)…" style={{padding:"6px 8px",border:"1px solid "+BORD,borderRadius:"4px",fontFamily:"Georgia,serif",fontSize:"12px",color:DARK}}/>
+                  <div style={{display:"flex",gap:"6px"}}>
+                    <button onClick={()=>{if(addName.trim()){setDays(prev=>prev.map(d=>d.date!==day.date?d:{...d,fixed:[...d.fixed,{id:"uf"+Date.now(),time:addTime,name:addName.trim(),note:"",tags:[]}]}));setAddName("");setAddTime("");setAddingFixed(null);}}} style={{flex:1,padding:"6px",background:GOLD,border:"none",borderRadius:"4px",color:"#fff",cursor:"pointer",fontSize:"12px"}}>Add</button>
+                    <button onClick={()=>setAddingFixed(null)} style={{padding:"6px 10px",background:"transparent",border:"1px solid "+BORD,borderRadius:"4px",color:MID,cursor:"pointer",fontSize:"12px"}}>✕</button>
+                  </div>
+                </div>
+              : <button onClick={()=>{setAddingFixed(day.date);setAddName("");setAddTime("");}} style={{width:"100%",padding:"8px",border:"1px dashed "+GOLD,borderRadius:"6px",background:"transparent",color:GOLD,fontFamily:"Georgia,serif",fontSize:"12px",cursor:"pointer",marginTop:"6px"}}>+ Add fixed item</button>
+            )}
           </div>}
           {day.choices.map((ch,ci)=><div key={ci} style={{marginBottom:"12px",padding:"12px",background:CARD,border:"1px solid "+BORD,borderRadius:"6px"}}>
             <div style={{fontFamily:"monospace",fontSize:"9px",letterSpacing:"0.12em",textTransform:"uppercase",color:"#8A6430",marginBottom:"10px",borderBottom:"1px solid "+BORD,paddingBottom:"8px"}}>{ch.label} <span style={{color:MID}}>· pick {ch.pick===1?"one":"up to "+ch.pick}</span></div>
-            {ch.options.filter(o=>!scratched[o.id]).map(opt=><OCard key={opt.id} opt={opt} state={selections[opt.id]||"neutral"} onToggle={()=>toggleSelect(opt.id,ch.options,ch.pick===1)} musts={musts} toggleMust={id=>setMusts(p=>({...p,[id]:!p[id]}))} onScratch={()=>{setScratched(p=>({...p,[opt.id]:true}));if(selections[opt.id]==="kept")setSelections(p=>({...p,[opt.id]:"neutral"}));}} onMove={()=>setMoveSheet({optId:opt.id,optName:opt.name,fromDate:day.date,fromLabel:ch.label,opt})}/>)}
+            {ch.options.filter(o=>!scratched[o.id]).map(opt=><OCard key={opt.id} opt={opt} state={selections[opt.id]||"neutral"} onToggle={()=>toggleSelect(opt.id,ch.options,ch.pick===1)} musts={musts} toggleMust={id=>setMusts(p=>({...p,[id]:!p[id]}))} onScratch={()=>{setScratched(p=>({...p,[opt.id]:true}));if(selections[opt.id]==="kept")setSelections(p=>({...p,[opt.id]:"neutral"}));}} onMove={()=>setMoveSheet({optId:opt.id,optName:opt.name,fromDate:day.date,fromLabel:ch.label,opt})} isBooked={booked?.[opt.id]} onBook={(id)=>setBooked(b=>({...b,[id]:!b[id]}))} editMode={editMode} onEdit={(updated)=>setDays(ds=>ds.map(d=>({...d,choices:d.choices.map(ch=>({...ch,options:ch.options.map(op=>op.id===updated.id?updated:op)}))})))}/>)}
             {ch.options.filter(o=>scratched[o.id]).length>0&&<div style={{paddingTop:"6px",borderTop:"1px dashed #E2DDD4",marginTop:"6px"}}><div style={{fontFamily:"monospace",fontSize:"9px",color:MID,letterSpacing:"0.08em",textTransform:"uppercase",marginBottom:"4px"}}>In archive</div>{ch.options.filter(o=>scratched[o.id]).map(o=><span key={o.id} style={{fontSize:"11px",color:MID,textDecoration:"line-through",marginRight:"8px"}}>{o.name} <button onClick={()=>setScratched(p=>({...p,[o.id]:false}))} style={{background:"none",border:"none",cursor:"pointer",color:GOLD,fontSize:"10px"}}>↩</button></span>)}</div>}
+            {editMode&&(addingOpt===day.date+":"+ci
+              ? <div style={{display:"flex",gap:"6px",marginBottom:"6px"}} onClick={e=>e.stopPropagation()}>
+                  <input autoFocus value={addName} onChange={e=>setAddName(e.target.value)} placeholder="Option name…" onKeyDown={e=>{if(e.key==="Enter"&&addName.trim()){setDays(prev=>prev.map(d=>d.date!==day.date?d:{...d,choices:d.choices.map((c,ci)=>ci!==parseInt(addingOpt.split(":")[1])?c:{...c,options:[...c.options,{id:"u"+Date.now(),name:addName.trim(),note:"",tags:[]}]})}));setAddName("");setAddingOpt(null);}if(e.key==="Escape")setAddingOpt(null);}} style={{flex:1,padding:"6px 8px",border:"1px solid "+GOLD,borderRadius:"4px",fontFamily:"Georgia,serif",fontSize:"12px",color:DARK}}/>
+                  <button onClick={()=>{if(addName.trim()){setDays(prev=>prev.map(d=>d.date!==day.date?d:{...d,choices:d.choices.map((c,ci)=>ci!==parseInt(addingOpt.split(":")[1])?c:{...c,options:[...c.options,{id:"u"+Date.now(),name:addName.trim(),note:"",tags:[]}]})}));setAddName("");setAddingOpt(null);}}} style={{padding:"6px 10px",background:GOLD,border:"none",borderRadius:"4px",color:"#fff",cursor:"pointer",fontSize:"12px"}}>Add</button>
+                  <button onClick={()=>setAddingOpt(null)} style={{padding:"6px 8px",background:"transparent",border:"1px solid "+BORD,borderRadius:"4px",color:MID,cursor:"pointer",fontSize:"12px"}}>✕</button>
+                </div>
+              : <button onClick={()=>{setAddingOpt(day.date+":"+ci);setAddName("");}} style={{width:"100%",padding:"8px",border:"1px dashed "+BORD,borderRadius:"6px",background:"transparent",color:MID,fontFamily:"Georgia,serif",fontSize:"12px",cursor:"pointer",marginBottom:"6px"}}>+ Add option</button>
+            )}
             <AddCustom onAdd={opt=>setDays(prev=>prev.map(d=>d.date!==day.date?d:{...d,choices:d.choices.map(c=>c.label!==ch.label?c:{...c,options:[...c.options,opt]})}))}/>
           </div>)}
           <div style={{marginTop:"12px"}}>
@@ -895,7 +923,16 @@ function PlanView({days,selections,musts,notes}) {
       return <div key={td.date} style={{marginBottom:"16px",padding:"12px 14px",background:CARD,border:"1px solid "+BORD,borderRadius:"8px"}}>
         <div style={{fontFamily:"monospace",fontSize:"9px",color:GOLD,letterSpacing:"0.08em",textTransform:"uppercase",marginBottom:"4px"}}>{td.date}</div>
         <div style={{fontSize:"14px",color:DARK,fontWeight:"500",marginBottom:"10px"}}>{td.title}</div>
-        {dk.map((item,i)=><div key={i} style={{paddingLeft:"12px",borderLeft:"2px solid "+GOLD,marginBottom:"6px"}}><PL name={item.name} style={{fontSize:"13px"}}/></div>)}
+        <div style={{marginBottom:"8px"}}>
+          {td.fixed?.map((f,i)=><div key={i} style={{display:"flex",gap:"8px",padding:"4px 0",fontSize:"12px",color:DARK}}>
+            <span style={{fontFamily:"monospace",fontSize:"9px",color:MID,minWidth:"48px",flexShrink:0,paddingTop:"2px"}}>{f.time}</span>
+            <div><div style={{fontWeight:"500"}}>{f.name}</div>{f.note&&<div style={{fontSize:"11px",color:MID,fontStyle:"italic",lineHeight:1.4}}>{f.note}</div>}</div>
+          </div>)}
+        </div>
+        {dk.length>0&&<div style={{borderTop:"1px solid "+BORD,paddingTop:"8px",marginTop:"4px"}}>
+          <div style={{fontFamily:"monospace",fontSize:"9px",color:GRN,letterSpacing:"0.08em",textTransform:"uppercase",marginBottom:"6px"}}>Confirmed choices</div>
+          {dk.map((item,i)=><div key={i} style={{paddingLeft:"12px",borderLeft:"2px solid "+GOLD,marginBottom:"6px"}}><PL name={item.name} style={{fontSize:"13px"}}/></div>)}
+        </div>}
         {note&&<div style={{marginTop:"8px",fontSize:"12px",color:DARK,fontStyle:"italic",lineHeight:1.6,padding:"8px",background:PALE,borderRadius:"4px",whiteSpace:"pre-wrap"}}>{note}</div>}
       </div>;
     })}</div>}
@@ -1005,21 +1042,30 @@ export default function App() {
   const [view,setView]=useState("build");
   const [shareMode,setShareMode]=useState(false);
   const [syncStatus,setSyncStatus]=useState(null);
+  const [booked,setBooked]=useState({});
+  const [editMode,setEditMode]=useState(false);
   const SKEY="jp26_shared_v1";
   useEffect(()=>{
-    window.storage?.get(KEY)?.then(r=>{
-      if(!r?.value) return;
-      const d=JSON.parse(r.value);
+    const load=(d)=>{
       if(d.selections) setSelections(d.selections);
       if(d.musts) setMusts(d.musts);
       if(d.scratched) setScratched(d.scratched);
       if(d.hiddenFixed) setHiddenFixed(d.hiddenFixed);
       if(d.notes) setNotes(d.notes);
-          }).catch(()=>{});
+      if(d.booked) setBooked(d.booked);
+      if(d.days) setDays(d.days);
+    };
+    if(window.storage){
+      window.storage?.get(KEY).then(r=>{if(r?.value)load(JSON.parse(r.value));}).catch(()=>{});
+    } else {
+      try{const s=localStorage.getItem(KEY);if(s)load(JSON.parse(s));}catch(e){}
+    }
   },[]);
   useEffect(()=>{
-    window.storage?.set(KEY,JSON.stringify({selections,musts,scratched,hiddenFixed,notes}))?.catch(()=>{});
-  },[selections,musts,scratched,hiddenFixed,notes]);
+    const data=JSON.stringify({selections,musts,scratched,hiddenFixed,notes,booked,days});
+    if(window.storage){window.storage.set(KEY,data).catch(()=>{});}
+    else{try{localStorage.setItem(KEY,data);}catch(e){}}
+  },[selections,musts,scratched,hiddenFixed,notes,booked,days]);
   useEffect(()=>{
     if(!shareMode) return;
     setSyncStatus("syncing");
@@ -1035,11 +1081,12 @@ export default function App() {
   const kept=days.flatMap(day=>day.choices.flatMap(ch=>ch.options.filter(o=>selections[o.id]==="kept").map(o=>({...o,date:day.date}))));
   const mustCount=Object.values(musts).filter(Boolean).length;
   const archiveCount=Object.values(scratched).filter(Boolean).length;
-  return <div style={{fontFamily:"Georgia, serif",background:PALE,color:DARK,minHeight:"100vh",maxWidth:"640px",margin:"0 auto",fontSize:"15px",paddingBottom:"env(safe-area-inset-bottom,0px)"}}>
+  return <div style={{fontFamily:"Georgia, serif",background:PALE,color:DARK,minHeight:"100vh",maxWidth:"100%",fontSize:"15px",paddingBottom:"env(safe-area-inset-bottom,0px)"}}>
     <div style={{padding:"12px 16px 0",background:"#EDE7DC",borderBottom:"1px solid "+BORD}}>
       <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",marginBottom:"6px"}}>
         <div><div style={{fontFamily:"monospace",fontSize:"10px",color:GOLD,letterSpacing:"0.12em",textTransform:"uppercase",marginBottom:"2px"}}>Alicia & Arthur · Japan · Nov 2026</div><div style={{fontSize:"18px",color:DARK,fontStyle:"italic"}}>Interactive Itinerary Planner</div></div>
         <div style={{display:"flex",flexDirection:"column",alignItems:"flex-end",gap:"4px",paddingTop:"2px"}}>
+          <button onClick={()=>setEditMode(e=>!e)} style={{padding:"5px 10px",background:editMode?"#6B8F71":"transparent",border:"1px solid "+(editMode?"#6B8F71":BORD),borderRadius:"20px",fontFamily:"monospace",fontSize:"10px",color:editMode?"#fff":MID,cursor:"pointer"}}>{editMode?"✏️ Editing":"✏️ Edit"}</button>
           <button onClick={()=>setShareMode(s=>!s)} style={{padding:"5px 10px",background:shareMode?GRN:"transparent",border:"1px solid "+(shareMode?GRN:BORD),borderRadius:"20px",fontFamily:"monospace",fontSize:"10px",color:shareMode?"#fff":MID,cursor:"pointer"}}>{shareMode?"Sharing ON":"Share w/ Arthur"}</button>
           {shareMode&&syncStatus&&<div style={{fontFamily:"monospace",fontSize:"9px",color:syncStatus==="synced"?GRN:syncStatus==="error"?RED:GOLD}}>{syncStatus==="syncing"?"syncing…":syncStatus==="synced"?"synced":"deploy to bolt.new"}</div>}
         </div>
@@ -1048,7 +1095,7 @@ export default function App() {
     </div>
     <div>
       {view==="today"&&<TodayView notes={notes} setNotes={setNotes} kept={kept}/>}
-      {view==="build"&&<BuildView days={days} setDays={setDays} selections={selections} setSelections={setSelections} musts={musts} setMusts={setMusts} scratched={scratched} setScratched={setScratched} hiddenFixed={hiddenFixed} setHiddenFixed={setHiddenFixed} notes={notes} setNotes={setNotes} />}
+      {view==="build"&&<BuildView days={days} setDays={setDays} selections={selections} setSelections={setSelections} musts={musts} setMusts={setMusts} scratched={scratched} setScratched={setScratched} hiddenFixed={hiddenFixed} setHiddenFixed={setHiddenFixed} notes={notes} setNotes={setNotes} editMode={editMode} booked={booked} setBooked={setBooked}/>}
       {view==="must"&&<MustView days={days} selections={selections} musts={musts} setMusts={setMusts}/>}
       {view==="archive"&&<ArchiveView days={days} scratched={scratched} setScratched={setScratched}/>}
       {view==="pack"&&<PackView/>}
